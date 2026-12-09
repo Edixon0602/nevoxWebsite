@@ -4,8 +4,9 @@ import { Navbar } from "@/components/layout/Navbar";
 import { Footer } from "@/components/layout/Footer";
 import { SectionWrapper } from "@/components/ui/SectionWrapper";
 import { Card } from "@/components/ui/Card";
-import { Button } from "@/components/ui/Button";
-import { ArrowRight, Browsers, UsersThree, Database, PlugsConnected } from "@phosphor-icons/react/dist/ssr";
+import { WhatsAppLink } from "@/components/ui/WhatsAppLink";
+import { WHATSAPP_MESSAGES } from "@/lib/whatsapp";
+import { ArrowRight, Browsers, UsersThree, Database, PlugsConnected, WhatsappLogo } from "@phosphor-icons/react/dist/ssr";
 
 export const metadata: Metadata = {
   title: "Custom Software Development for Growing Businesses | Nevox",
@@ -48,13 +49,14 @@ export default function DesarrolloSoftware_EN() {
               We design and build web platforms, B2B portals, internal tools, and cloud APIs with Next.js and TypeScript to replace fragile spreadsheets and scale operations.
             </p>
             <div className="flex flex-wrap items-center gap-4">
-              <Button
-                variant="primary"
-                data-cal-link="serranonevox/descubrimiento"
-                data-cal-config='{"layout":"month_view"}'
+              <WhatsAppLink
+                source="desarrollo_software_hero"
+                message={WHATSAPP_MESSAGES.software_en}
+                className="inline-flex items-center justify-center gap-2.5 rounded-xl bg-accent text-bg px-6 py-3 text-sm font-semibold tracking-tight hover:bg-accent-hover transition-all active:scale-[0.98] shadow-lg shadow-accent/15"
               >
-                Book Discovery Call
-              </Button>
+                <WhatsappLogo weight="fill" className="w-5 h-5" />
+                <span>Get a Quote on WhatsApp</span>
+              </WhatsAppLink>
               <a
                 href="#solutions"
                 className="group inline-flex items-center justify-center gap-2 rounded-xl border border-white/10 bg-white/[0.03] px-6 py-3 text-sm font-medium text-text-primary hover:bg-white/[0.08] hover:border-white/20 transition-all"
@@ -128,14 +130,14 @@ export default function DesarrolloSoftware_EN() {
                 We assess your requirements, define the technical architecture, and map out a clear delivery roadmap.
               </p>
             </div>
-            <Button
-              variant="primary"
-              className="shrink-0"
-              data-cal-link="serranonevox/descubrimiento"
-              data-cal-config='{"layout":"month_view"}'
+            <WhatsAppLink
+              source="desarrollo_software_cta"
+              message={WHATSAPP_MESSAGES.software_en}
+              className="shrink-0 inline-flex items-center justify-center gap-2.5 rounded-xl bg-accent text-bg px-6 py-3.5 text-sm font-semibold tracking-tight hover:bg-accent-hover transition-all active:scale-[0.98] shadow-lg shadow-accent/15"
             >
-              Book Free Consultation
-            </Button>
+              <WhatsappLogo weight="fill" className="w-5 h-5" />
+              <span>Get a Quote on WhatsApp</span>
+            </WhatsAppLink>
           </div>
         </SectionWrapper>
       </div>

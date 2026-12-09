@@ -4,7 +4,9 @@ import { Navbar } from "@/components/layout/Navbar";
 import { Footer } from "@/components/layout/Footer";
 import { SectionWrapper } from "@/components/ui/SectionWrapper";
 import { Card } from "@/components/ui/Card";
-import { ArrowRight, Robot, Infinity, ChartBar, Gear } from "@phosphor-icons/react/dist/ssr";
+import { WhatsAppLink } from "@/components/ui/WhatsAppLink";
+import { WHATSAPP_MESSAGES } from "@/lib/whatsapp";
+import { ArrowRight, Robot, Infinity, ChartBar, Gear, WhatsappLogo } from "@phosphor-icons/react/dist/ssr";
 
 export const metadata: Metadata = {
   title: "AI Automation & Custom Agents | Nevox",
@@ -47,10 +49,18 @@ export default function Automatizacion_EN() {
             <p className="text-lg md:text-xl text-text-secondary leading-relaxed text-balance max-w-2xl mb-4">
               We eliminate repetitive manual work by connecting your existing tools, orchestrating workflows with n8n, and deploying AI models trained on your business data.
             </p>
-            <div className="flex items-center gap-4">
+            <div className="flex flex-wrap items-center gap-4">
+              <WhatsAppLink
+                source="automatizacion_hero"
+                message={WHATSAPP_MESSAGES.automatizacion_en}
+                className="inline-flex items-center justify-center gap-2.5 rounded-xl bg-accent text-bg py-3.5 px-7 text-sm font-semibold tracking-tight hover:bg-accent-hover transition-all active:scale-[0.98] shadow-lg shadow-accent/15"
+              >
+                <WhatsappLogo weight="fill" className="w-5 h-5" />
+                <span>Chat on WhatsApp</span>
+              </WhatsAppLink>
               <a
                 href="#soluciones"
-                className="group inline-flex items-center justify-center gap-2.5 rounded-xl bg-accent text-bg py-3.5 px-7 text-sm font-semibold tracking-tight hover:bg-accent-hover transition-all active:scale-[0.98] shadow-sm"
+                className="group inline-flex items-center justify-center gap-2 rounded-xl border border-white/10 bg-white/[0.03] px-6 py-3.5 text-sm font-medium text-text-primary hover:bg-white/[0.08] hover:border-white/20 transition-all"
               >
                 <span>Explore Solutions</span>
                 <ArrowRight weight="bold" className="w-4 h-4 transition-transform group-hover:translate-x-1" />
@@ -109,6 +119,28 @@ export default function Automatizacion_EN() {
               </p>
             </Card>
 
+          </div>
+        </SectionWrapper>
+
+        {/* Bottom CTA */}
+        <SectionWrapper size="default">
+          <div className="rounded-3xl border border-white/10 bg-surface/60 p-8 md:p-14 flex flex-col md:flex-row items-start md:items-center justify-between gap-8">
+            <div className="flex flex-col gap-3 max-w-2xl">
+              <h2 className="font-display text-3xl md:text-4xl font-bold tracking-tight text-text-primary">
+                Ready to automate your operations with AI?
+              </h2>
+              <p className="text-text-secondary leading-relaxed">
+                Tell us which workflows you want to streamline and we will design a custom automation or AI agent for your team.
+              </p>
+            </div>
+            <WhatsAppLink
+              source="automatizacion_cta"
+              message={WHATSAPP_MESSAGES.automatizacion_en}
+              className="shrink-0 inline-flex items-center justify-center gap-2.5 rounded-xl bg-accent text-bg px-6 py-3.5 text-sm font-semibold tracking-tight hover:bg-accent-hover transition-all active:scale-[0.98] shadow-lg shadow-accent/15"
+            >
+              <WhatsappLogo weight="fill" className="w-5 h-5" />
+              <span>Chat on WhatsApp</span>
+            </WhatsAppLink>
           </div>
         </SectionWrapper>
 

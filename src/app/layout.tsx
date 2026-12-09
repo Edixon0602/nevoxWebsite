@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { Geist, Outfit } from "next/font/google";
 import Script from "next/script";
-import { CalEmbed } from "@/components/ui/CalEmbed";
+import { FloatingWhatsApp } from "@/components/ui/FloatingWhatsApp";
 import { SITE_URL, absoluteUrl } from "@/lib/site";
 import "./globals.css";
 
@@ -48,7 +48,7 @@ export default function RootLayout({
       className={`${geist.variable} ${outfit.variable} h-full antialiased`}
     >
       <body className="min-h-full flex flex-col font-sans bg-bg text-text-primary selection:bg-accent/30">
-        <CalEmbed />
+        <FloatingWhatsApp />
         <Script
           id="gtm-script"
           strategy="lazyOnload"

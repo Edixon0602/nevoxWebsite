@@ -4,8 +4,9 @@ import * as React from "react";
 import Link from "next/link";
 import { usePathname, useRouter } from "next/navigation";
 import { motion, AnimatePresence } from "motion/react";
-import { List, X, Translate } from "@phosphor-icons/react/dist/ssr";
-import { Button } from "../ui/Button";
+import { List, X, Translate, WhatsappLogo } from "@phosphor-icons/react/dist/ssr";
+import { WhatsAppLink } from "../ui/WhatsAppLink";
+import { WHATSAPP_MESSAGES } from "@/lib/whatsapp";
 
 import { Logo } from "../ui/Logo";
 
@@ -50,6 +51,14 @@ export const Navbar = () => {
   const isEn = pathname.startsWith('/en');
   const lang = isEn ? 'en' : 'es';
   const links = NAV_LINKS[lang];
+
+  const whatsappMessage = pathname.includes('/desarrollo-software')
+    ? (isEn ? WHATSAPP_MESSAGES.software_en : WHATSAPP_MESSAGES.software_es)
+    : pathname.includes('/automatizacion')
+    ? (isEn ? WHATSAPP_MESSAGES.automatizacion_en : WHATSAPP_MESSAGES.automatizacion_es)
+    : pathname.startsWith('/blog')
+    ? WHATSAPP_MESSAGES.blog_es
+    : (isEn ? WHATSAPP_MESSAGES.home_en : WHATSAPP_MESSAGES.home_es);
 
   const handleLanguageSwitch = () => {
     const normalizedPath =
@@ -110,15 +119,14 @@ export const Navbar = () => {
               <Translate className="w-4 h-4" />
               {isEn ? 'ES' : 'EN'}
             </button>
-            <Button 
-              variant="primary" 
-              icon={false} 
-              className="py-2 px-5 text-xs font-semibold"
-              data-cal-link="serranonevox/descubrimiento"
-              data-cal-config='{"layout":"month_view"}'
+            <WhatsAppLink
+              source="navbar_desktop"
+              message={whatsappMessage}
+              className="inline-flex items-center justify-center gap-2 rounded-xl bg-accent text-bg py-2 px-5 text-xs font-semibold tracking-tight hover:bg-accent-hover transition-all active:scale-[0.98] shadow-sm"
             >
-              {isEn ? "Book a Call" : "Agendar"}
-            </Button>
+              <WhatsappLogo weight="fill" className="w-4 h-4" />
+              <span>WhatsApp</span>
+            </WhatsAppLink>
           </div>
 
           {/* Mobile Toggle */}
@@ -182,14 +190,15 @@ export const Navbar = () => {
                 transition={{ delay: 0.4, ease: [0.32, 0.72, 0, 1] }}
                 className="mt-8"
               >
-                <Button 
-                  className="w-full text-lg py-4"
+                <WhatsAppLink
+                  source="navbar_mobile"
+                  message={whatsappMessage}
                   onClick={() => setIsOpen(false)}
-                  data-cal-link="serranonevox/descubrimiento"
-                  data-cal-config='{"layout":"month_view"}'
+                  className="w-full inline-flex items-center justify-center gap-2.5 rounded-xl bg-accent text-bg py-4 px-6 text-lg font-semibold tracking-tight hover:bg-accent-hover transition-all active:scale-[0.98] shadow-sm"
                 >
-                  {isEn ? "Book Strategy Session" : "Agendar consultoría"}
-                </Button>
+                  <WhatsappLogo weight="fill" className="w-5 h-5" />
+                  <span>{isEn ? "Chat on WhatsApp" : "Hablar por WhatsApp"}</span>
+                </WhatsAppLink>
               </motion.div>
             </div>
           </motion.div>

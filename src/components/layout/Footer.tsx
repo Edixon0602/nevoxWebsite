@@ -2,6 +2,8 @@ import * as React from "react";
 import Link from "next/link";
 import { ArrowUpRight } from "@phosphor-icons/react/dist/ssr";
 import { Logo } from "../ui/Logo";
+import { WhatsAppLink } from "../ui/WhatsAppLink";
+import { WHATSAPP_MESSAGES } from "@/lib/whatsapp";
 
 const CONTENT = {
   es: {
@@ -78,6 +80,14 @@ export const Footer = ({ lang = "es" }: { lang?: "es" | "en" }) => {
           <div className="flex flex-col gap-6">
             <p className="text-text-primary font-medium">{t.contact}</p>
             <div className="flex flex-col gap-4">
+              <WhatsAppLink
+                source="footer"
+                message={lang === "en" ? WHATSAPP_MESSAGES.home_en : WHATSAPP_MESSAGES.home_es}
+                className="group inline-flex items-center gap-1 text-text-secondary hover:text-accent transition-colors text-sm"
+              >
+                WhatsApp
+                <ArrowUpRight className="w-3 h-3 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
+              </WhatsAppLink>
               <a href="https://www.instagram.com/nevoxagency/" target="_blank" rel="noopener noreferrer" className="group inline-flex items-center gap-1 text-text-secondary hover:text-accent transition-colors text-sm">
                 Instagram
                 <ArrowUpRight className="w-3 h-3 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />

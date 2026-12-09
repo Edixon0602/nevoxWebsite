@@ -44,7 +44,7 @@ export default function PrivacidadPage() {
                 En Nevox, recopilamos información para brindar mejores servicios tecnológicos y de automatización a todos nuestros clientes. La información que recogemos incluye:
               </p>
               <ul className="list-disc pl-6 space-y-2">
-                <li>Información de contacto (nombre, correo electrónico, teléfono) proporcionada a través de nuestros formularios o enlaces de Cal.com.</li>
+                <li>Información de contacto (nombre, correo electrónico, teléfono) proporcionada a través de nuestros canales de contacto directo como WhatsApp o correo electrónico.</li>
                 <li>Datos analíticos de navegación (direcciones IP, comportamiento en el sitio) mediante herramientas como Google Analytics y Meta Pixel.</li>
                 <li>Información operativa de tu negocio cuando decides compartirla durante nuestras sesiones estratégicas de descubrimiento.</li>
               </ul>

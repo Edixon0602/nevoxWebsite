@@ -1,6 +1,8 @@
 import { Navbar } from "@/components/layout/Navbar"
 import { Footer } from "@/components/layout/Footer"
 import { SectionWrapper } from "@/components/ui/SectionWrapper"
+import { WhatsAppLink } from "@/components/ui/WhatsAppLink"
+import { WhatsappLogo } from "@phosphor-icons/react/dist/ssr"
 import { AuthorBio } from "./AuthorBio"
 
 interface BlogLayoutProps {
@@ -50,6 +52,25 @@ export function BlogLayout({ children, frontMatter }: BlogLayoutProps) {
             
             <div className="prose prose-invert prose-lg max-w-none prose-headings:font-display prose-headings:font-bold prose-a:text-accent prose-a:no-underline hover:prose-a:underline prose-img:rounded-xl">
               {children}
+            </div>
+
+            <div className="mt-14 rounded-2xl border border-accent/20 bg-surface/80 p-6 md:p-8 flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
+              <div className="flex flex-col gap-2 max-w-xl">
+                <h2 className="font-display text-xl md:text-2xl font-bold text-text-primary tracking-tight">
+                  ¿Quieres evaluar esta solución para tu empresa?
+                </h2>
+                <p className="text-sm md:text-base text-text-secondary leading-relaxed">
+                  Cuéntanos tu caso directo por WhatsApp y te respondemos con criterio técnico, sin formularios ni rodeos.
+                </p>
+              </div>
+              <WhatsAppLink
+                source="blog_article_cta"
+                message={`Hola Nevox, acabo de leer "${frontMatter.title}" y quiero evaluar una solución para mi empresa.`}
+                className="shrink-0 inline-flex items-center justify-center gap-2.5 rounded-xl bg-accent text-bg px-6 py-3.5 text-sm font-semibold tracking-tight hover:bg-accent-hover transition-all active:scale-[0.98] shadow-lg shadow-accent/15"
+              >
+                <WhatsappLogo weight="fill" className="w-5 h-5" />
+                <span>Consultar por WhatsApp</span>
+              </WhatsAppLink>
             </div>
 
             <AuthorBio />
