@@ -1,10 +1,27 @@
 import { Navbar } from "@/components/layout/Navbar";
 import { Footer } from "@/components/layout/Footer";
 import { Metadata } from "next";
+import { absoluteUrl } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Términos y Condiciones | Nevox",
   description: "Términos y condiciones de uso de los servicios de Nevox.",
+  alternates: {
+    canonical: '/terminos',
+    languages: {
+      es: '/terminos',
+      en: '/en/terminos',
+      'x-default': '/terminos',
+    },
+  },
+  openGraph: {
+    title: "Términos y Condiciones | Nevox",
+    description: "Términos y condiciones de uso de los servicios de Nevox.",
+    url: absoluteUrl('/terminos'),
+    siteName: "Nevox",
+    locale: "es_ES",
+    type: "website",
+  },
 };
 
 export default function TerminosPage() {
@@ -17,7 +34,7 @@ export default function TerminosPage() {
             Términos y Condiciones
           </h1>
           <p className="text-text-secondary mb-12">
-            Última actualización: {new Date().toLocaleDateString('es-ES', { month: 'long', year: 'numeric' })}
+            Última actualización: Diciembre de 2026
           </p>
 
           <div className="space-y-8 text-text-secondary leading-relaxed">

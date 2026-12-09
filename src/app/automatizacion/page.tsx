@@ -1,11 +1,8 @@
-"use client";
-
 import { Navbar } from "@/components/layout/Navbar";
 import { Footer } from "@/components/layout/Footer";
 import { SectionWrapper } from "@/components/ui/SectionWrapper";
-import { Button } from "@/components/ui/Button";
 import { Card } from "@/components/ui/Card";
-import { Robot, Infinity, ChartBar, Gear } from "@phosphor-icons/react/dist/ssr";
+import { ArrowRight, Robot, Infinity, ChartBar, Gear } from "@phosphor-icons/react/dist/ssr";
 
 export default function Automatizacion() {
   return (
@@ -28,19 +25,20 @@ export default function Automatizacion() {
               Reemplazamos tareas manuales repetitivas conectando tus herramientas existentes, integrando flujos con n8n y desplegando modelos de IA entrenados con los datos de tu negocio.
             </p>
             <div className="flex items-center gap-4">
-              <Button 
-                className="py-3.5 px-7"
-                onClick={() => document.getElementById('soluciones')?.scrollIntoView({ behavior: 'smooth' })}
+              <a
+                href="#soluciones"
+                className="group inline-flex items-center justify-center gap-2.5 rounded-xl bg-accent text-bg py-3.5 px-7 text-sm font-semibold tracking-tight hover:bg-accent-hover transition-all active:scale-[0.98] shadow-sm"
               >
-                Explorar soluciones
-              </Button>
+                <span>Explorar soluciones</span>
+                <ArrowRight weight="bold" className="w-4 h-4 transition-transform group-hover:translate-x-1" />
+              </a>
             </div>
           </div>
         </SectionWrapper>
 
         {/* Automation Services Grid */}
         <SectionWrapper size="default" className="bg-surface/30">
-          <div id="soluciones" className="flex flex-col mb-16">
+          <div id="soluciones" className="flex flex-col mb-16 scroll-mt-24">
             <h2 className="font-display text-4xl md:text-5xl font-bold tracking-tight text-text-primary max-w-2xl">
               Nuestras Soluciones Tecnológicas
             </h2>

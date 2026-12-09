@@ -20,6 +20,46 @@ const nextConfig: NextConfig = {
         destination: '/en/automatizacion',
         permanent: true,
       },
+      {
+        source: '/privacy-policy',
+        destination: '/privacidad',
+        permanent: true,
+      },
+      {
+        source: '/privacy-policy.php',
+        destination: '/privacidad',
+        permanent: true,
+      },
+      {
+        source: '/terms',
+        destination: '/terminos',
+        permanent: true,
+      },
+      {
+        source: '/blog/agencia-de-marketing-venezuela',
+        destination: '/blog',
+        permanent: true,
+      },
+      {
+        source: '/blog/edicion-de-video-para-redes-sociales-venezuela',
+        destination: '/blog',
+        permanent: true,
+      },
+      {
+        source: '/blog/gestion-de-redes-sociales-venezuela',
+        destination: '/blog',
+        permanent: true,
+      },
+      {
+        source: '/blog/marketing-digital-pymes-venezuela',
+        destination: '/blog',
+        permanent: true,
+      },
+      {
+        source: '/blog/marketing-digital-venezuela-guia-completa',
+        destination: '/blog',
+        permanent: true,
+      },
     ];
   },
 } as any;

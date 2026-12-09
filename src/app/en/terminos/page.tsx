@@ -1,5 +1,28 @@
+import { Metadata } from "next";
+import { absoluteUrl } from "@/lib/site";
 import { Navbar } from "@/components/layout/Navbar";
 import { Footer } from "@/components/layout/Footer";
+
+export const metadata: Metadata = {
+  title: "Terms and Conditions | Nevox",
+  description: "Terms and conditions governing the use of Nevox website and services.",
+  alternates: {
+    canonical: '/en/terminos',
+    languages: {
+      es: '/terminos',
+      en: '/en/terminos',
+      'x-default': '/terminos',
+    },
+  },
+  openGraph: {
+    title: "Terms and Conditions | Nevox",
+    description: "Terms and conditions governing the use of Nevox website and services.",
+    url: absoluteUrl('/en/terminos'),
+    siteName: "Nevox",
+    locale: "en_US",
+    type: "website",
+  },
+};
 
 export default function Terminos_EN() {
   return (
@@ -12,7 +35,7 @@ export default function Terminos_EN() {
         </h1>
         <div className="text-text-secondary leading-relaxed space-y-4">
           <p>
-            Last updated: {new Date().toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric' })}
+            Last updated: December 2026
           </p>
           <p>
             These terms and conditions outline the rules and regulations for the use of Nevox's Website, located at nevox.pro.

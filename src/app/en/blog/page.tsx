@@ -6,6 +6,13 @@ import { SectionWrapper } from '@/components/ui/SectionWrapper'
 export const metadata: Metadata = {
   title: 'Blog | Nevox',
   description: 'Software development, AI, and workflow automation resources.',
+  robots: {
+    index: false,
+    follow: true,
+  },
+  alternates: {
+    canonical: '/en/blog',
+  },
 }
 
 export default function BlogHubEN() {

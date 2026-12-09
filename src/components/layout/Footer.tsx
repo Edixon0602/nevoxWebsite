@@ -16,7 +16,7 @@ const CONTENT = {
     rights: "Todos los derechos reservados.",
     based: "Basados en LATAM, trabajando globalmente.",
     links: {
-      software: "/#servicios",
+      software: "/desarrollo-software",
       automation: "/automatizacion",
       blog: "/blog",
       privacy: "/privacidad",
@@ -35,7 +35,7 @@ const CONTENT = {
     rights: "All rights reserved.",
     based: "Based in LATAM, working globally.",
     links: {
-      software: "/en#servicios",
+      software: "/en/desarrollo-software",
       automation: "/en/automatizacion",
       blog: "/en/blog",
       privacy: "/en/privacidad",

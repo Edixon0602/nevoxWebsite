@@ -1,10 +1,27 @@
 import { Navbar } from "@/components/layout/Navbar";
 import { Footer } from "@/components/layout/Footer";
 import { Metadata } from "next";
+import { absoluteUrl } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Política de Privacidad | Nevox",
   description: "Política de privacidad y tratamiento de datos de Nevox.",
+  alternates: {
+    canonical: '/privacidad',
+    languages: {
+      es: '/privacidad',
+      en: '/en/privacidad',
+      'x-default': '/privacidad',
+    },
+  },
+  openGraph: {
+    title: "Política de Privacidad | Nevox",
+    description: "Política de privacidad y tratamiento de datos de Nevox.",
+    url: absoluteUrl('/privacidad'),
+    siteName: "Nevox",
+    locale: "es_ES",
+    type: "website",
+  },
 };
 
 export default function PrivacidadPage() {
@@ -17,7 +34,7 @@ export default function PrivacidadPage() {
             Política de Privacidad
           </h1>
           <p className="text-text-secondary mb-12">
-            Última actualización: {new Date().toLocaleDateString('es-ES', { month: 'long', year: 'numeric' })}
+            Última actualización: Diciembre de 2026
           </p>
 
           <div className="space-y-8 text-text-secondary leading-relaxed">

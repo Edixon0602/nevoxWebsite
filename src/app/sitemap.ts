@@ -1,54 +1,49 @@
-import { MetadataRoute } from 'next'
-import fs from 'fs'
-import path from 'path'
+import { MetadataRoute } from 'next';
+import { getBlogPosts } from '@/lib/blog';
+import { absoluteUrl } from '@/lib/site';
+
+const STATIC_LAST_MODIFIED = new Date('2026-12-09');
+
+const BILINGUAL_PAIRS: Array<[esPath: string, enPath: string]> = [
+  ['/', '/en'],
+  ['/desarrollo-software', '/en/desarrollo-software'],
+  ['/automatizacion', '/en/automatizacion'],
+  ['/privacidad', '/en/privacidad'],
+  ['/terminos', '/en/terminos'],
+];
+
+const MONOLINGUAL_ROUTES = ['/blog', '/blog/autor/edixon-serrano'];
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const baseUrl = 'https://nevox.pro'
+  const bilingualRoutes: MetadataRoute.Sitemap = BILINGUAL_PAIRS.flatMap(([esPath, enPath]) => {
+    const languages = {
+      es: absoluteUrl(esPath),
+      en: absoluteUrl(enPath),
+    };
 
-  // Static pages
-  const routes = [
-    '',
-    '/automatizacion',
-    '/en',
-    '/en/automatizacion',
-    '/privacidad',
-    '/terminos',
-    '/en/privacidad',
-    '/en/terminos',
-    '/blog',
-    '/en/blog',
-    '/blog/autor/edixon-serrano'
-  ]
+    return [
+      {
+        url: absoluteUrl(esPath),
+        lastModified: STATIC_LAST_MODIFIED,
+        alternates: { languages },
+      },
+      {
+        url: absoluteUrl(enPath),
+        lastModified: STATIC_LAST_MODIFIED,
+        alternates: { languages },
+      },
+    ];
+  });
 
-  const staticRoutes = routes.map((route) => ({
-    url: `${baseUrl}${route}`,
-    lastModified: new Date(),
-    changeFrequency: 'weekly' as const,
-    priority: route === '' ? 1 : 0.8,
-  }))
+  const monolingualRoutes: MetadataRoute.Sitemap = MONOLINGUAL_ROUTES.map((route) => ({
+    url: absoluteUrl(route),
+    lastModified: STATIC_LAST_MODIFIED,
+  }));
 
-  // Blog posts (dynamic)
-  let blogRoutes: MetadataRoute.Sitemap = []
-  
-  try {
-    const blogDir = path.join(process.cwd(), 'src/content/blog')
-    if (fs.existsSync(blogDir)) {
-      const files = fs.readdirSync(blogDir)
-      const mdxFiles = files.filter((file) => file.endsWith('.mdx'))
-      
-      blogRoutes = mdxFiles.map((file) => {
-        const slug = file.replace(/\.mdx$/, '')
-        return {
-          url: `${baseUrl}/blog/${slug}`,
-          lastModified: new Date(),
-          changeFrequency: 'monthly' as const,
-          priority: 0.7,
-        }
-      })
-    }
-  } catch (error) {
-    console.error('Error generating blog sitemap:', error)
-  }
+  const blogRoutes: MetadataRoute.Sitemap = getBlogPosts().map((post) => ({
+    url: absoluteUrl(`/blog/${post.slug}`),
+    lastModified: new Date(post.lastUpdated || post.date),
+  }));
 
-  return [...staticRoutes, ...blogRoutes]
+  return [...bilingualRoutes, ...monolingualRoutes, ...blogRoutes];
 }

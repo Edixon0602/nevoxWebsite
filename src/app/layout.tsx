@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Geist, Outfit } from "next/font/google";
 import Script from "next/script";
 import { CalEmbed } from "@/components/ui/CalEmbed";
+import { SITE_URL, absoluteUrl } from "@/lib/site";
 import "./globals.css";
 
 const geist = Geist({
@@ -15,7 +16,7 @@ const outfit = Outfit({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://nevox.pro"),
+  metadataBase: new URL(SITE_URL),
   title: "Nevox | Desarrollo de Software, Automatización & IA",
   description: "Nevox es la agencia especializada en desarrollo de software a medida, automatización de procesos e integraciones de Inteligencia Artificial para empresas.",
   icons: {
@@ -25,7 +26,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Nevox | Desarrollo de Software, Automatización & IA",
     description: "Desarrollo de software a medida, automatización de procesos e integraciones de IA para empresas.",
-    url: "https://nevox.pro",
+    url: SITE_URL,
     siteName: "Nevox",
     locale: "es_ES",
     type: "website",
@@ -73,16 +74,15 @@ export default function RootLayout({
             gtag('config', 'G-G6F5EYJX8T');`
           }}
         />
-        <Script
-          id="organization-schema"
+        <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{
             __html: JSON.stringify({
               "@context": "https://schema.org",
               "@type": "Organization",
               "name": "Nevox",
-              "url": "https://nevox.pro",
-              "logo": "https://nevox.pro/icon.png",
+              "url": SITE_URL,
+              "logo": absoluteUrl('/icon.png'),
               "description": "Agencia especializada en desarrollo de software, automatización de procesos e integraciones de inteligencia artificial para empresas en Venezuela y LATAM.",
               "email": "hola@nevox.pro",
               "founder": {

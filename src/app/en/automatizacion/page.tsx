@@ -1,11 +1,31 @@
-"use client";
-
+import { Metadata } from "next";
+import { absoluteUrl } from "@/lib/site";
 import { Navbar } from "@/components/layout/Navbar";
 import { Footer } from "@/components/layout/Footer";
 import { SectionWrapper } from "@/components/ui/SectionWrapper";
-import { Button } from "@/components/ui/Button";
 import { Card } from "@/components/ui/Card";
-import { Robot, Infinity, ChartBar, Gear } from "@phosphor-icons/react/dist/ssr";
+import { ArrowRight, Robot, Infinity, ChartBar, Gear } from "@phosphor-icons/react/dist/ssr";
+
+export const metadata: Metadata = {
+  title: "AI Automation & Custom Agents | Nevox",
+  description: "Automate your business with custom AI agents, RPA workflow integrations, CRM orchestration, and real-time BI dashboards.",
+  alternates: {
+    canonical: '/en/automatizacion',
+    languages: {
+      es: '/automatizacion',
+      en: '/en/automatizacion',
+      'x-default': '/automatizacion',
+    },
+  },
+  openGraph: {
+    title: "AI Automation & Custom Agents | Nevox",
+    description: "Automate your business with custom AI agents, RPA workflow integrations, CRM orchestration, and real-time BI dashboards.",
+    url: absoluteUrl('/en/automatizacion'),
+    siteName: "Nevox",
+    locale: "en_US",
+    type: "website",
+  },
+};
 
 export default function Automatizacion_EN() {
   return (
@@ -28,19 +48,20 @@ export default function Automatizacion_EN() {
               We eliminate repetitive manual work by connecting your existing tools, orchestrating workflows with n8n, and deploying AI models trained on your business data.
             </p>
             <div className="flex items-center gap-4">
-              <Button 
-                className="py-3.5 px-7"
-                onClick={() => document.getElementById('soluciones')?.scrollIntoView({ behavior: 'smooth' })}
+              <a
+                href="#soluciones"
+                className="group inline-flex items-center justify-center gap-2.5 rounded-xl bg-accent text-bg py-3.5 px-7 text-sm font-semibold tracking-tight hover:bg-accent-hover transition-all active:scale-[0.98] shadow-sm"
               >
-                Explore Solutions
-              </Button>
+                <span>Explore Solutions</span>
+                <ArrowRight weight="bold" className="w-4 h-4 transition-transform group-hover:translate-x-1" />
+              </a>
             </div>
           </div>
         </SectionWrapper>
 
         {/* Automation Services Grid */}
         <SectionWrapper size="default" className="bg-surface/30">
-          <div id="soluciones" className="flex flex-col mb-16">
+          <div id="soluciones" className="flex flex-col mb-16 scroll-mt-24">
             <h2 className="font-display text-4xl md:text-5xl font-bold tracking-tight text-text-primary max-w-2xl">
               Our Tech Solutions
             </h2>
@@ -94,6 +115,19 @@ export default function Automatizacion_EN() {
       </div>
 
       <Footer lang="en" />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify({
+            "@context": "https://schema.org",
+            "@type": "Service",
+            "name": "AI Automation & Custom Agents",
+            "provider": { "@type": "Organization", "name": "Nevox" },
+            "areaServed": ["Venezuela", "LATAM"],
+            "serviceType": "Process Automation and Artificial Intelligence"
+          })
+        }}
+      />
     </main>
   );
 }

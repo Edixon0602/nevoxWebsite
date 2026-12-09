@@ -12,7 +12,7 @@ const CONTENT = {
       desc: "Construimos aplicaciones web, portales de clientes y arquitecturas cloud con Next.js, Node.js y TypeScript.",
       list: ['Aplicaciones web y plataformas a medida', 'Portales de clientes y paneles internos', 'Arquitecturas cloud y microservicios', 'Diseño de APIs e integraciones seguras'],
       cta: "Conocer más sobre software",
-      href: "/automatizacion"
+      href: "/desarrollo-software"
     },
     automation: {
       title: "Automatización & IA",
@@ -29,7 +29,7 @@ const CONTENT = {
       desc: "We build web applications, client portals, and cloud architectures with Next.js, Node.js, and TypeScript.",
       list: ['Custom web apps and platforms', 'Client portals and internal dashboards', 'Cloud architectures and microservices', 'Secure API design and integrations'],
       cta: "Learn more about software",
-      href: "/en/automatizacion"
+      href: "/en/desarrollo-software"
     },
     automation: {
       title: "Automation & AI",

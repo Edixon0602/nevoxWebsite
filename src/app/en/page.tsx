@@ -1,4 +1,5 @@
 import { Metadata } from "next";
+import { absoluteUrl } from "@/lib/site";
 import { Navbar } from "@/components/layout/Navbar";
 import { Hero } from "@/components/sections/Hero";
 import { TrustBar } from "@/components/sections/TrustBar";
@@ -12,10 +13,18 @@ import { Footer } from "@/components/layout/Footer";
 export const metadata: Metadata = {
   title: "Nevox | Custom Software, Automation & AI",
   description: "Agency specializing in custom software development, process automation, and AI integrations for businesses.",
+  alternates: {
+    canonical: '/en',
+    languages: {
+      es: '/',
+      en: '/en',
+      'x-default': '/',
+    },
+  },
   openGraph: {
     title: "Nevox | Custom Software, Automation & AI",
     description: "Custom software development, workflow automation, and AI integrations for scaling businesses.",
-    url: "https://nevox.pro/en",
+    url: absoluteUrl('/en'),
     siteName: "Nevox",
     locale: "en_US",
     type: "website",

@@ -15,6 +15,11 @@ import { Metadata } from "next";
 export const metadata: Metadata = {
   alternates: {
     canonical: '/',
+    languages: {
+      es: '/',
+      en: '/en',
+      'x-default': '/',
+    },
   },
 };
 

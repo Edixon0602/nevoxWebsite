@@ -1,17 +1,19 @@
-import { MetadataRoute } from 'next'
- 
+import { MetadataRoute } from 'next';
+import { SITE_URL } from '@/lib/site';
+
 export default function robots(): MetadataRoute.Robots {
   return {
     rules: [
       {
-        userAgent: ['Googlebot', 'GPTBot', 'OAI-SearchBot', 'ClaudeBot', 'PerplexityBot', 'Google-Extended', 'Bingbot'],
+        userAgent: '*',
         allow: '/',
+        disallow: ['/propuestas', '/api/'],
       },
       {
         userAgent: 'CCBot',
         disallow: '/',
       },
     ],
-    sitemap: 'https://nevox.pro/sitemap.xml',
-  }
+    sitemap: `${SITE_URL}/sitemap.xml`,
+  };
 }

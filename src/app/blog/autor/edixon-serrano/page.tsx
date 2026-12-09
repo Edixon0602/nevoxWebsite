@@ -3,10 +3,17 @@ import { Navbar } from '@/components/layout/Navbar'
 import { Footer } from '@/components/layout/Footer'
 import { SectionWrapper } from '@/components/ui/SectionWrapper'
 import { AuthorBio } from '@/components/layout/AuthorBio'
+import { SITE_URL, absoluteUrl } from '@/lib/site'
 
 export const metadata: Metadata = {
   title: 'Edixon Serrano — Founder & CEO | Nevox',
   description: 'Conoce más sobre Edixon Serrano, especialista en desarrollo de software, automatización e IA en Venezuela y fundador de Nevox.',
+  alternates: {
+    canonical: '/blog/autor/edixon-serrano',
+  },
+  openGraph: {
+    url: absoluteUrl('/blog/autor/edixon-serrano'),
+  },
 }
 
 export default function AuthorPage() {
@@ -15,8 +22,8 @@ export default function AuthorPage() {
     "@type": "Person",
     "name": "Edixon Serrano",
     "jobTitle": "Founder & CEO de Nevox",
-    "image": "https://nevox.pro/authors/edixon-serrano.jpg",
-    "url": "https://nevox.pro/blog/autor/edixon-serrano",
+    "image": absoluteUrl('/authors/edixon-serrano.jpg'),
+    "url": absoluteUrl('/blog/autor/edixon-serrano'),
     "sameAs": [
       "https://www.linkedin.com/in/edixon-serrano",
       "https://www.instagram.com/sedev06/",
@@ -25,7 +32,7 @@ export default function AuthorPage() {
     "worksFor": {
       "@type": "Organization",
       "name": "Nevox",
-      "url": "https://nevox.pro"
+      "url": SITE_URL
     }
   }
 

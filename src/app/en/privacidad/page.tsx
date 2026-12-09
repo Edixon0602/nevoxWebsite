@@ -1,5 +1,28 @@
+import { Metadata } from "next";
+import { absoluteUrl } from "@/lib/site";
 import { Navbar } from "@/components/layout/Navbar";
 import { Footer } from "@/components/layout/Footer";
+
+export const metadata: Metadata = {
+  title: "Privacy Policy | Nevox",
+  description: "Nevox privacy policy and data protection practices.",
+  alternates: {
+    canonical: '/en/privacidad',
+    languages: {
+      es: '/privacidad',
+      en: '/en/privacidad',
+      'x-default': '/privacidad',
+    },
+  },
+  openGraph: {
+    title: "Privacy Policy | Nevox",
+    description: "Nevox privacy policy and data protection practices.",
+    url: absoluteUrl('/en/privacidad'),
+    siteName: "Nevox",
+    locale: "en_US",
+    type: "website",
+  },
+};
 
 export default function Privacidad_EN() {
   return (
@@ -12,7 +35,7 @@ export default function Privacidad_EN() {
         </h1>
         <div className="text-text-secondary leading-relaxed space-y-4">
           <p>
-            Last updated: {new Date().toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric' })}
+            Last updated: December 2026
           </p>
           <p>
             At Nevox, accessible from nevox.pro, one of our main priorities is the privacy of our visitors. This Privacy Policy document contains types of information that is collected and recorded by Nevox and how we use it.

@@ -1,12 +1,12 @@
 # Nevox
-> Agencia digital en Venezuela especializada en marketing, automatización e IA.
+> Agencia especializada en desarrollo de software a medida, automatización de procesos e integraciones de Inteligencia Artificial para empresas en Venezuela y LATAM.
 
 ## Servicios
-- [Marketing & RRSS](https://nevox.pro/smma): Gestión de redes sociales, Meta Ads, SEO y creación de contenido.
-- [Automatización & IA](https://nevox.pro/automatizacion): Chatbots inteligentes, RPA, dashboards y consultoría tecnológica.
+- [Desarrollo de Software a Medida](https://nevox.pro/desarrollo-software): Aplicaciones web y SaaS, portales de clientes B2B, sistemas internos, APIs e integraciones cloud con Next.js y TypeScript.
+- [Automatización & IA](https://nevox.pro/automatizacion): Agentes inteligentes, automatización de flujos, RPA, dashboards y consultoría tecnológica.
 
 ## Blog
-- [Blog](https://nevox.pro/blog): Recursos de marketing digital, IA y automatización para negocios en Venezuela.
+- [Blog](https://nevox.pro/blog): Artículos sobre desarrollo de software, automatización e inteligencia artificial aplicada a negocios.
 
 ## Contacto
 - Email: hola@nevox.pro

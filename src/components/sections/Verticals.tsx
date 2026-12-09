@@ -18,7 +18,7 @@ export const Verticals = () => {
               </p>
             </div>
             
-            <Link href="/automatizacion" className="mt-auto self-start">
+            <Link href="/desarrollo-software" className="mt-auto self-start">
               <Button variant="ghost">Ver soluciones de software</Button>
             </Link>
           </div>

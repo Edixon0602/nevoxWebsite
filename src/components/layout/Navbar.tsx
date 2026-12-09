@@ -12,14 +12,34 @@ import { Logo } from "../ui/Logo";
 const NAV_LINKS = {
   es: [
     { href: "/", label: "Inicio" },
+    { href: "/desarrollo-software", label: "Software" },
     { href: "/automatizacion", label: "Automatización & IA" },
     { href: "/blog", label: "Blog" },
   ],
   en: [
     { href: "/en", label: "Home" },
+    { href: "/en/desarrollo-software", label: "Software" },
     { href: "/en/automatizacion", label: "Automation & AI" },
     { href: "/en/blog", label: "Blog" },
   ]
+};
+
+const ES_TO_EN_ROUTES: Record<string, string> = {
+  "/": "/en",
+  "/desarrollo-software": "/en/desarrollo-software",
+  "/automatizacion": "/en/automatizacion",
+  "/blog": "/en/blog",
+  "/privacidad": "/en/privacidad",
+  "/terminos": "/en/terminos",
+};
+
+const EN_TO_ES_ROUTES: Record<string, string> = {
+  "/en": "/",
+  "/en/desarrollo-software": "/desarrollo-software",
+  "/en/automatizacion": "/automatizacion",
+  "/en/blog": "/blog",
+  "/en/privacidad": "/privacidad",
+  "/en/terminos": "/terminos",
 };
 
 export const Navbar = () => {
@@ -32,13 +52,18 @@ export const Navbar = () => {
   const links = NAV_LINKS[lang];
 
   const handleLanguageSwitch = () => {
+    const normalizedPath =
+      pathname.length > 1 && pathname.endsWith('/')
+        ? pathname.slice(0, -1)
+        : pathname || '/';
+
     if (isEn) {
-      // switch to ES
-      const newPath = pathname.replace(/^\/en/, '') || '/';
+      const newPath = EN_TO_ES_ROUTES[normalizedPath] ?? '/';
       router.push(newPath);
     } else {
-      // switch to EN
-      const newPath = `/en${pathname === '/' ? '' : pathname}`;
+      const newPath =
+        ES_TO_EN_ROUTES[normalizedPath] ??
+        (normalizedPath.startsWith('/blog/') ? '/en/blog' : '/en');
       router.push(newPath);
     }
     setIsOpen(false);
