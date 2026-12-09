@@ -3,7 +3,6 @@
 import * as React from "react";
 import { SectionWrapper } from "../ui/SectionWrapper";
 import { Plus, Minus } from "@phosphor-icons/react/dist/ssr";
-import { motion, AnimatePresence } from "motion/react";
 
 const FAQS = [
   {
@@ -48,6 +47,9 @@ export const FAQ = () => {
             return (
               <div key={i} className="flex flex-col border-b border-white/5">
                 <button
+                  type="button"
+                  aria-expanded={isOpen}
+                  aria-controls={`faq-answer-${i}`}
                   onClick={() => setOpenIndex(isOpen ? null : i)}
                   className="flex items-center justify-between w-full py-6 text-left group"
                 >
@@ -58,21 +60,18 @@ export const FAQ = () => {
                     {isOpen ? <Minus className="w-5 h-5" /> : <Plus className="w-5 h-5" />}
                   </div>
                 </button>
-                <AnimatePresence>
-                  {isOpen && (
-                    <motion.div
-                      initial={{ height: 0, opacity: 0 }}
-                      animate={{ height: "auto", opacity: 1 }}
-                      exit={{ height: 0, opacity: 0 }}
-                      transition={{ duration: 0.3, ease: [0.32, 0.72, 0, 1] }}
-                      className="overflow-hidden"
-                    >
-                      <p className="pb-6 text-text-secondary leading-relaxed pr-8 md:pr-12">
-                        {faq.a}
-                      </p>
-                    </motion.div>
-                  )}
-                </AnimatePresence>
+                <div
+                  id={`faq-answer-${i}`}
+                  className={`grid transition-[grid-template-rows,opacity] duration-300 ease-[cubic-bezier(0.32,0.72,0,1)] ${
+                    isOpen ? "grid-rows-[1fr] opacity-100" : "grid-rows-[0fr] opacity-0"
+                  }`}
+                >
+                  <div className="overflow-hidden">
+                    <p className="pb-6 text-text-secondary leading-relaxed pr-8 md:pr-12">
+                      {faq.a}
+                    </p>
+                  </div>
+                </div>
               </div>
             );
           })}

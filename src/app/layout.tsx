@@ -51,7 +51,7 @@ export default function RootLayout({
         <CalEmbed />
         <Script
           id="gtm-script"
-          strategy="afterInteractive"
+          strategy="lazyOnload"
           dangerouslySetInnerHTML={{
             __html: `(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
             new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
@@ -61,12 +61,12 @@ export default function RootLayout({
           }}
         />
         <Script
-          strategy="afterInteractive"
+          strategy="lazyOnload"
           src="https://www.googletagmanager.com/gtag/js?id=G-G6F5EYJX8T"
         />
         <Script
           id="ga4-script"
-          strategy="afterInteractive"
+          strategy="lazyOnload"
           dangerouslySetInnerHTML={{
             __html: `window.dataLayer = window.dataLayer || [];
             function gtag(){dataLayer.push(arguments);}
@@ -90,16 +90,25 @@ export default function RootLayout({
                 "name": "Edixon Serrano"
               },
               "areaServed": ["Venezuela", "LATAM"],
+              "knowsAbout": [
+                "Desarrollo de Software a Medida",
+                "Next.js",
+                "TypeScript",
+                "Automatización de Procesos",
+                "Inteligencia Artificial",
+                "Integración de APIs"
+              ],
               "sameAs": [
                 "https://www.instagram.com/nevoxagency/",
-                "https://www.linkedin.com/in/edixon-serrano"
+                "https://www.linkedin.com/in/edixon-serrano",
+                "https://www.tiktok.com/@sedev06"
               ]
             })
           }}
         />
         <Script
           id="meta-pixel"
-          strategy="afterInteractive"
+          strategy="lazyOnload"
           dangerouslySetInnerHTML={{
             __html: `!function(f,b,e,v,n,t,s)
             {if(f.fbq)return;n=f.fbq=function(){n.callMethod?

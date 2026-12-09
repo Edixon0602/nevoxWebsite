@@ -1,3 +1,4 @@
+import { absoluteUrl } from "@/lib/site";
 import { Navbar } from "@/components/layout/Navbar";
 import { Footer } from "@/components/layout/Footer";
 import { SectionWrapper } from "@/components/ui/SectionWrapper";
@@ -102,6 +103,29 @@ export default function Automatizacion() {
             "provider": { "@type": "Organization", "name": "Nevox" },
             "areaServed": "Venezuela",
             "serviceType": "Automatización e Inteligencia Artificial"
+          })
+        }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify({
+            "@context": "https://schema.org",
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Inicio",
+                "item": absoluteUrl("/")
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Automatización & IA",
+                "item": absoluteUrl("/automatizacion")
+              }
+            ]
           })
         }}
       />

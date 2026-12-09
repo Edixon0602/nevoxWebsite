@@ -5,6 +5,25 @@
 - [Desarrollo de Software a Medida](https://nevox.pro/desarrollo-software): Aplicaciones web y SaaS, portales de clientes B2B, sistemas internos, APIs e integraciones cloud con Next.js y TypeScript.
 - [Automatización & IA](https://nevox.pro/automatizacion): Agentes inteligentes, automatización de flujos, RPA, dashboards y consultoría tecnológica.
 
+## Guías Principales
+
+### Desarrollo de Software a Medida (Venezuela)
+- [¿Cuánto Cuesta Desarrollar Software a Medida en Venezuela? (Precios 2026)](https://nevox.pro/blog/cuanto-cuesta-desarrollar-software-a-medida-venezuela)
+- [Cómo Elegir una Empresa de Desarrollo de Software en Venezuela](https://nevox.pro/blog/como-elegir-empresa-desarrollo-software-venezuela)
+- [Software a Medida vs SaaS para Empresas en Venezuela: ¿Cuál Conviene?](https://nevox.pro/blog/software-a-medida-vs-saas-empresas-venezuela)
+- [Desarrollo de Portal de Clientes B2B en Venezuela: Arquitectura, Costos y Guía Técnica](https://nevox.pro/blog/desarrollo-portal-de-clientes-b2b-venezuela)
+- [Cómo Reemplazar Excel por un Sistema Web en Empresas de Venezuela](https://nevox.pro/blog/reemplazar-excel-por-sistema-web-empresas-venezuela)
+- [Integración de APIs entre CRM, ERP y WhatsApp en Venezuela: Arquitectura y Costos](https://nevox.pro/blog/integracion-apis-crm-erp-whatsapp-venezuela)
+- [Next.js y TypeScript para Aplicaciones Empresariales en Venezuela: Ventajas, Arquitectura y ROI](https://nevox.pro/blog/nextjs-typescript-aplicaciones-empresariales-venezuela)
+- [Cómo Desarrollar un MVP de Software B2B en Venezuela en 6 a 8 Semanas](https://nevox.pro/blog/como-desarrollar-mvp-software-b2b-venezuela)
+
+### Automatización & Inteligencia Artificial
+- [Agencia de Inteligencia Artificial en Venezuela: Qué Hacemos y Por Qué Importa](https://nevox.pro/blog/agencia-ia-inteligencia-artificial-venezuela)
+- [Automatización Empresarial en Venezuela: La Guía Práctica para 2026](https://nevox.pro/blog/automatizacion-empresarial-venezuela)
+- [Chatbots con IA para Negocios en Venezuela: Implementación](https://nevox.pro/blog/chatbots-ia-negocios-venezuela)
+- [Cómo Automatizar Tu Negocio con Inteligencia Artificial](https://nevox.pro/blog/como-automatizar-negocio-con-ia)
+- [¿Qué es una Agencia de Automatización con IA y Cómo Ayuda?](https://nevox.pro/blog/que-es-agencia-automatizacion-ia)
+
 ## Blog
 - [Blog](https://nevox.pro/blog): Artículos sobre desarrollo de software, automatización e inteligencia artificial aplicada a negocios.
 

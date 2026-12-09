@@ -61,7 +61,7 @@ export const Footer = ({ lang = "es" }: { lang?: "es" | "en" }) => {
           </div>
 
           <div className="flex flex-col gap-6">
-            <h4 className="text-text-primary font-medium">{t.services}</h4>
+            <p className="text-text-primary font-medium">{t.services}</p>
             <div className="flex flex-col gap-4">
               <Link href={t.links.software} className="text-text-secondary hover:text-accent transition-colors text-sm">
                 {t.softwareService}
@@ -76,7 +76,7 @@ export const Footer = ({ lang = "es" }: { lang?: "es" | "en" }) => {
           </div>
 
           <div className="flex flex-col gap-6">
-            <h4 className="text-text-primary font-medium">{t.contact}</h4>
+            <p className="text-text-primary font-medium">{t.contact}</p>
             <div className="flex flex-col gap-4">
               <a href="https://www.instagram.com/nevoxagency/" target="_blank" rel="noopener noreferrer" className="group inline-flex items-center gap-1 text-text-secondary hover:text-accent transition-colors text-sm">
                 Instagram
@@ -90,7 +90,7 @@ export const Footer = ({ lang = "es" }: { lang?: "es" | "en" }) => {
           </div>
 
           <div className="flex flex-col gap-6">
-            <h4 className="text-text-primary font-medium">{t.legal}</h4>
+            <p className="text-text-primary font-medium">{t.legal}</p>
             <div className="flex flex-col gap-4">
               <Link href={t.links.privacy} className="text-text-secondary hover:text-accent transition-colors text-sm">
                 {t.privacy}

@@ -9,6 +9,8 @@ export const Logo = ({ className = "h-10 w-auto" }: { className?: string }) => {
           src="/logo-final.png" 
           alt="Nevox Logo"
           fill
+          sizes="48px"
+          fetchPriority="high"
           className="object-contain scale-[1.35]"
           priority
         />
