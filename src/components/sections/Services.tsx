@@ -17,7 +17,7 @@ const CONTENT = {
     automation: {
       title: "Automatización & IA",
       desc: "Conectamos herramientas existentes y desplegamos agentes de IA para procesar información y ejecutar acciones 24/7.",
-      list: ['Agentes conversacionales especializados (FlowBot)', 'Automatización de flujos de trabajo con n8n', 'Sincronización de bases de datos, CRM y ERP', 'Monitoreo de datos y tableros en tiempo real'],
+      list: ['Agentes conversacionales especializados (FlowBot)', 'Automatización de flujos de trabajo e integraciones a medida', 'Sincronización de bases de datos, CRM y ERP', 'Monitoreo de datos y tableros en tiempo real'],
       cta: "Explorar automatización & IA",
       href: "/automatizacion"
     }
@@ -34,7 +34,7 @@ const CONTENT = {
     automation: {
       title: "Automation & AI",
       desc: "We connect existing toolchains and deploy AI agents to process data and execute operational tasks 24/7.",
-      list: ['Specialized conversational agents (FlowBot)', 'Workflow automation via n8n', 'Database, CRM, and ERP synchronization', 'Real-time telemetry and reporting'],
+      list: ['Specialized conversational agents (FlowBot)', 'Custom workflow automation & integrations', 'Database, CRM, and ERP synchronization', 'Real-time telemetry and reporting'],
       cta: "Explore automation & AI",
       href: "/en/automatizacion"
     }
@@ -55,7 +55,7 @@ export const Services = ({ lang = "es" }: { lang?: "es" | "en" }) => {
       <div className="grid grid-cols-1 md:grid-cols-2 gap-6 lg:gap-8">
         
         {/* Software Development Vertical */}
-        <Card className="group h-full" innerClassName="flex flex-col h-full justify-between gap-8 p-8 md:p-10">
+        <Card className="group h-full transition-colors hover:ring-accent/30" innerClassName="flex flex-col h-full justify-between gap-8 p-8 md:p-10">
           <div className="flex flex-col gap-6">
             <div className="w-12 h-12 rounded-xl bg-white/[0.04] border border-white/10 flex items-center justify-center">
               <Code weight="duotone" className="w-6 h-6 text-text-primary" />
@@ -74,6 +74,13 @@ export const Services = ({ lang = "es" }: { lang?: "es" | "en" }) => {
                 </li>
               ))}
             </ul>
+            <div className="flex flex-wrap gap-2">
+              {["Next.js", "TypeScript", "PostgreSQL", "REST / Webhooks"].map((chip) => (
+                <span key={chip} className="font-mono text-[11px] px-2.5 py-1 rounded-md bg-white/[0.04] border border-white/10 text-text-tertiary">
+                  {chip}
+                </span>
+              ))}
+            </div>
           </div>
           
           <Link href={t.software.href} className="inline-flex items-center gap-2 text-sm font-semibold text-text-primary hover:text-accent transition-colors pt-6 border-t border-white/5">
@@ -83,7 +90,7 @@ export const Services = ({ lang = "es" }: { lang?: "es" | "en" }) => {
         </Card>
 
         {/* Automation & AI Vertical */}
-        <Card className="group h-full" innerClassName="flex flex-col h-full justify-between gap-8 p-8 md:p-10">
+        <Card className="group h-full transition-colors hover:ring-accent/30" innerClassName="flex flex-col h-full justify-between gap-8 p-8 md:p-10">
           <div className="flex flex-col gap-6">
             <div className="w-12 h-12 rounded-xl bg-white/[0.04] border border-white/10 flex items-center justify-center">
               <Robot weight="duotone" className="w-6 h-6 text-accent" />
@@ -102,6 +109,13 @@ export const Services = ({ lang = "es" }: { lang?: "es" | "en" }) => {
                 </li>
               ))}
             </ul>
+            <div className="flex flex-wrap gap-2">
+              {["Webhooks & APIs", "FlowBot IA", "WhatsApp API", "CRM / ERP"].map((chip) => (
+                <span key={chip} className="font-mono text-[11px] px-2.5 py-1 rounded-md bg-white/[0.04] border border-white/10 text-text-tertiary">
+                  {chip}
+                </span>
+              ))}
+            </div>
           </div>
           
           <Link href={t.automation.href} className="inline-flex items-center gap-2 text-sm font-semibold text-text-primary hover:text-accent transition-colors pt-6 border-t border-white/5">

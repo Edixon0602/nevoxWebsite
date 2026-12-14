@@ -14,7 +14,7 @@ const CONTENT = {
       {
         number: "02",
         title: "Diseño y arquitectura",
-        desc: "Definimos la arquitectura del software, esquemas de bases de datos, flujos de n8n y contratos de API a la medida de tus requerimientos.",
+        desc: "Definimos la arquitectura del software, esquemas de bases de datos, flujos automatizados y contratos de API a la medida de tus requerimientos.",
       },
       {
         number: "03",
@@ -35,7 +35,7 @@ const CONTENT = {
       {
         number: "02",
         title: "Architecture & system design",
-        desc: "We define software architecture, database models, n8n workflows, and API contracts tailored to your exact operational requirements.",
+        desc: "We define software architecture, database models, automated workflows, and API contracts tailored to your exact operational requirements.",
       },
       {
         number: "03",
