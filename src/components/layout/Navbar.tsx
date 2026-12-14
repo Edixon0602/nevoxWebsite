@@ -15,12 +15,14 @@ const NAV_LINKS = {
     { href: "/", label: "Inicio" },
     { href: "/desarrollo-software", label: "Software" },
     { href: "/automatizacion", label: "Automatización & IA" },
+    { href: "/marketing-digital", label: "Marketing" },
     { href: "/blog", label: "Blog" },
   ],
   en: [
     { href: "/en", label: "Home" },
     { href: "/en/desarrollo-software", label: "Software" },
     { href: "/en/automatizacion", label: "Automation & AI" },
+    { href: "/en/marketing-digital", label: "Marketing" },
     { href: "/en/blog", label: "Blog" },
   ]
 };
@@ -29,6 +31,7 @@ const ES_TO_EN_ROUTES: Record<string, string> = {
   "/": "/en",
   "/desarrollo-software": "/en/desarrollo-software",
   "/automatizacion": "/en/automatizacion",
+  "/marketing-digital": "/en/marketing-digital",
   "/blog": "/en/blog",
   "/privacidad": "/en/privacidad",
   "/terminos": "/en/terminos",
@@ -38,6 +41,7 @@ const EN_TO_ES_ROUTES: Record<string, string> = {
   "/en": "/",
   "/en/desarrollo-software": "/desarrollo-software",
   "/en/automatizacion": "/automatizacion",
+  "/en/marketing-digital": "/marketing-digital",
   "/en/blog": "/blog",
   "/en/privacidad": "/privacidad",
   "/en/terminos": "/terminos",
@@ -56,6 +60,8 @@ export const Navbar = () => {
     ? (isEn ? WHATSAPP_MESSAGES.software_en : WHATSAPP_MESSAGES.software_es)
     : pathname.includes('/automatizacion')
     ? (isEn ? WHATSAPP_MESSAGES.automatizacion_en : WHATSAPP_MESSAGES.automatizacion_es)
+    : pathname.includes('/marketing-digital')
+    ? (isEn ? WHATSAPP_MESSAGES.marketing_en : WHATSAPP_MESSAGES.marketing_es)
     : pathname.startsWith('/blog')
     ? WHATSAPP_MESSAGES.blog_es
     : (isEn ? WHATSAPP_MESSAGES.home_en : WHATSAPP_MESSAGES.home_es);

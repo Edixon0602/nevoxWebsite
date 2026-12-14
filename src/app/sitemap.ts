@@ -3,11 +3,13 @@ import { getBlogPosts } from '@/lib/blog';
 import { absoluteUrl } from '@/lib/site';
 
 const STATIC_LAST_MODIFIED = new Date('2026-12-09');
+const MARKETING_LAST_MODIFIED = new Date('2026-12-14');
 
-const BILINGUAL_PAIRS: Array<[esPath: string, enPath: string]> = [
+const BILINGUAL_PAIRS: Array<[esPath: string, enPath: string, lastModified?: Date]> = [
   ['/', '/en'],
   ['/desarrollo-software', '/en/desarrollo-software'],
   ['/automatizacion', '/en/automatizacion'],
+  ['/marketing-digital', '/en/marketing-digital', MARKETING_LAST_MODIFIED],
   ['/privacidad', '/en/privacidad'],
   ['/terminos', '/en/terminos'],
 ];
@@ -15,21 +17,22 @@ const BILINGUAL_PAIRS: Array<[esPath: string, enPath: string]> = [
 const MONOLINGUAL_ROUTES = ['/blog', '/blog/autor/edixon-serrano'];
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const bilingualRoutes: MetadataRoute.Sitemap = BILINGUAL_PAIRS.flatMap(([esPath, enPath]) => {
+  const bilingualRoutes: MetadataRoute.Sitemap = BILINGUAL_PAIRS.flatMap(([esPath, enPath, lastModified]) => {
     const languages = {
       es: absoluteUrl(esPath),
       en: absoluteUrl(enPath),
     };
+    const modDate = lastModified ?? STATIC_LAST_MODIFIED;
 
     return [
       {
         url: absoluteUrl(esPath),
-        lastModified: STATIC_LAST_MODIFIED,
+        lastModified: modDate,
         alternates: { languages },
       },
       {
         url: absoluteUrl(enPath),
-        lastModified: STATIC_LAST_MODIFIED,
+        lastModified: modDate,
         alternates: { languages },
       },
     ];

@@ -1,7 +1,7 @@
 import * as React from "react";
 import { SectionWrapper } from "../ui/SectionWrapper";
 import { Card } from "../ui/Card";
-import { ArrowRight, Code, Robot } from "@phosphor-icons/react/dist/ssr";
+import { ArrowRight, Code, Robot, Megaphone } from "@phosphor-icons/react/dist/ssr";
 import Link from "next/link";
 
 const CONTENT = {
@@ -20,6 +20,13 @@ const CONTENT = {
       list: ['Agentes conversacionales especializados (FlowBot)', 'Automatización de flujos de trabajo e integraciones a medida', 'Sincronización de bases de datos, CRM y ERP', 'Monitoreo de datos y tableros en tiempo real'],
       cta: "Explorar automatización & IA",
       href: "/automatizacion"
+    },
+    marketing: {
+      title: "Marketing Digital & RRSS",
+      desc: "Posicionamos tu marca y escalamos tu adquisición con contenido estratégico, Meta Ads y embudos conectados a WhatsApp y CRM.",
+      list: ['Gestión estratégica de redes sociales', 'Meta Ads y campañas de performance con ROI medible', 'Producción de contenido y video (Reels / Shorts)', 'Embudos de conversión directos a WhatsApp y CRM'],
+      cta: "Explorar marketing digital",
+      href: "/marketing-digital"
     }
   },
   en: {
@@ -37,6 +44,13 @@ const CONTENT = {
       list: ['Specialized conversational agents (FlowBot)', 'Custom workflow automation & integrations', 'Database, CRM, and ERP synchronization', 'Real-time telemetry and reporting'],
       cta: "Explore automation & AI",
       href: "/en/automatizacion"
+    },
+    marketing: {
+      title: "Digital Marketing & Social",
+      desc: "We position your brand and scale lead acquisition with strategic content, Meta Ads, and funnels wired to WhatsApp and your CRM.",
+      list: ['Strategic social media management', 'Performance Meta Ads with measurable ROI', 'Short-form video & creative production (Reels / Shorts)', 'Direct WhatsApp & CRM conversion funnels'],
+      cta: "Explore digital marketing",
+      href: "/en/marketing-digital"
     }
   }
 };
@@ -52,7 +66,7 @@ export const Services = ({ lang = "es" }: { lang?: "es" | "en" }) => {
         </h2>
       </div>
 
-      <div className="grid grid-cols-1 md:grid-cols-2 gap-6 lg:gap-8">
+      <div className="grid grid-cols-1 md:grid-cols-3 gap-6 lg:gap-8">
         
         {/* Software Development Vertical */}
         <Card className="group h-full transition-colors hover:ring-accent/30" innerClassName="flex flex-col h-full justify-between gap-8 p-8 md:p-10">
@@ -120,6 +134,41 @@ export const Services = ({ lang = "es" }: { lang?: "es" | "en" }) => {
           
           <Link href={t.automation.href} className="inline-flex items-center gap-2 text-sm font-semibold text-text-primary hover:text-accent transition-colors pt-6 border-t border-white/5">
             {t.automation.cta}
+            <ArrowRight weight="bold" className="w-4 h-4 transition-transform group-hover:translate-x-1" />
+          </Link>
+        </Card>
+
+        {/* Marketing Digital Vertical */}
+        <Card className="group h-full transition-colors hover:ring-accent/30" innerClassName="flex flex-col h-full justify-between gap-8 p-8 md:p-10">
+          <div className="flex flex-col gap-6">
+            <div className="w-12 h-12 rounded-xl bg-white/[0.04] border border-white/10 flex items-center justify-center">
+              <Megaphone weight="duotone" className="w-6 h-6 text-accent" />
+            </div>
+            <div className="flex flex-col gap-3">
+              <h3 className="font-display text-2xl md:text-3xl font-bold text-text-primary">{t.marketing.title}</h3>
+              <p className="text-text-secondary leading-relaxed">
+                {t.marketing.desc}
+              </p>
+            </div>
+            <ul className="flex flex-col gap-2.5 mt-2">
+              {t.marketing.list.map((item) => (
+                <li key={item} className="flex items-center gap-3 text-sm text-text-secondary">
+                  <span className="text-accent font-mono text-xs">-</span>
+                  {item}
+                </li>
+              ))}
+            </ul>
+            <div className="flex flex-wrap gap-2">
+              {["Meta Ads", "Instagram / TikTok", "Reels & Video", "WhatsApp CRM"].map((chip) => (
+                <span key={chip} className="font-mono text-[11px] px-2.5 py-1 rounded-md bg-white/[0.04] border border-white/10 text-text-tertiary">
+                  {chip}
+                </span>
+              ))}
+            </div>
+          </div>
+
+          <Link href={t.marketing.href} className="inline-flex items-center gap-2 text-sm font-semibold text-text-primary hover:text-accent transition-colors pt-6 border-t border-white/5">
+            {t.marketing.cta}
             <ArrowRight weight="bold" className="w-4 h-4 transition-transform group-hover:translate-x-1" />
           </Link>
         </Card>

@@ -11,6 +11,7 @@ const CONTENT = {
     services: "Servicios",
     softwareService: "Desarrollo de Software",
     automationService: "Automatización & IA",
+    marketingService: "Marketing Digital",
     contact: "Contacto",
     legal: "Legal",
     privacy: "Política de Privacidad",
@@ -20,6 +21,7 @@ const CONTENT = {
     links: {
       software: "/desarrollo-software",
       automation: "/automatizacion",
+      marketing: "/marketing-digital",
       blog: "/blog",
       privacy: "/privacidad",
       terms: "/terminos"
@@ -30,6 +32,7 @@ const CONTENT = {
     services: "Services",
     softwareService: "Software Development",
     automationService: "Automation & AI",
+    marketingService: "Digital Marketing",
     contact: "Contact",
     legal: "Legal",
     privacy: "Privacy Policy",
@@ -39,6 +42,7 @@ const CONTENT = {
     links: {
       software: "/en/desarrollo-software",
       automation: "/en/automatizacion",
+      marketing: "/en/marketing-digital",
       blog: "/en/blog",
       privacy: "/en/privacidad",
       terms: "/en/terminos"
@@ -70,6 +74,9 @@ export const Footer = ({ lang = "es" }: { lang?: "es" | "en" }) => {
               </Link>
               <Link href={t.links.automation} className="text-text-secondary hover:text-accent transition-colors text-sm">
                 {t.automationService}
+              </Link>
+              <Link href={t.links.marketing} className="text-text-secondary hover:text-accent transition-colors text-sm">
+                {t.marketingService}
               </Link>
               <Link href={t.links.blog} className="text-text-secondary hover:text-accent transition-colors text-sm">
                 Blog

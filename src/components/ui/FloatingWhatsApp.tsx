@@ -14,6 +14,11 @@ function getContextMessage(pathname: string | null, isEn: boolean): string {
       ? WHATSAPP_MESSAGES.automatizacion_en
       : WHATSAPP_MESSAGES.automatizacion_es;
   }
+  if (pathname?.includes("/marketing-digital")) {
+    return isEn
+      ? WHATSAPP_MESSAGES.marketing_en
+      : WHATSAPP_MESSAGES.marketing_es;
+  }
   if (pathname?.startsWith("/blog")) {
     return WHATSAPP_MESSAGES.blog_es;
   }

@@ -62,12 +62,12 @@ const nextConfig: NextConfig = {
     return [
       {
         source: '/smma',
-        destination: '/automatizacion',
+        destination: '/marketing-digital',
         permanent: true,
       },
       {
         source: '/en/smma',
-        destination: '/en/automatizacion',
+        destination: '/en/marketing-digital',
         permanent: true,
       },
       {
@@ -86,28 +86,13 @@ const nextConfig: NextConfig = {
         permanent: true,
       },
       {
-        source: '/blog/agencia-de-marketing-venezuela',
-        destination: '/blog',
-        permanent: true,
-      },
-      {
         source: '/blog/edicion-de-video-para-redes-sociales-venezuela',
-        destination: '/blog',
-        permanent: true,
-      },
-      {
-        source: '/blog/gestion-de-redes-sociales-venezuela',
-        destination: '/blog',
+        destination: '/marketing-digital',
         permanent: true,
       },
       {
         source: '/blog/marketing-digital-pymes-venezuela',
-        destination: '/blog',
-        permanent: true,
-      },
-      {
-        source: '/blog/marketing-digital-venezuela-guia-completa',
-        destination: '/blog',
+        destination: '/marketing-digital',
         permanent: true,
       },
     ];

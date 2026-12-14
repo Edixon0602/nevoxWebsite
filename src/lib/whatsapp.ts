@@ -8,6 +8,8 @@ export const WHATSAPP_MESSAGES = {
   software_en: "Hi Nevox, I'd like a quote for custom software development for my business.",
   automatizacion_es: "Hola Nevox, quiero automatizar procesos o implementar un agente de IA en mi negocio.",
   automatizacion_en: "Hi Nevox, I'd like to automate workflows or deploy an AI agent for my business.",
+  marketing_es: "Hola Nevox, quiero evaluar gestión de redes sociales, Meta Ads o una estrategia de marketing digital para mi negocio.",
+  marketing_en: "Hi Nevox, I'd like to discuss social media management, Meta Ads, or digital marketing for my business.",
   blog_es: "Hola Nevox, leí una guía en su blog y quiero evaluar una solución para mi empresa.",
   floating_es: "Hola Nevox, vengo de su web y quiero consultar sobre un proyecto.",
   floating_en: "Hi Nevox, I'm reaching out from your website to discuss a project.",
