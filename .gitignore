@@ -98,3 +98,10 @@ playwright-report/
 # Internal / client-specific agent skills
 .agents/skills/apv-motors/
 .agents/skills/premium-pdf/
+
+# Google API / OAuth credentials (never commit)
+oauth_client.json
+oauth_token.json
+service_account.json
+client_secret*.json
+google-api.json

@@ -7,7 +7,8 @@
     "build": "next build",
     "start": "next start",
     "lint": "eslint",
-    "indexnow": "node scripts/ping-indexnow.mjs"
+    "indexnow": "node scripts/ping-indexnow.mjs",
+    "seo:report": "python scripts/seo-report.py"
   },
   "dependencies": {
     "@phosphor-icons/react": "^2.1.10",
