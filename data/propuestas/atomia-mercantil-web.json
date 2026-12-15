@@ -7,7 +7,7 @@
   "alcance": [
     {
       "titulo": "Transferencias BUY en Mercantil en Línea (Web)",
-      "descripcion": "Automatización del flujo de pago en bolívares por transferencia bancaria desde el portal web de Mercantil (mismo banco y otros bancos, según los datos de la orden), eliminando la dependencia del emulador Android para esta operación."
+      "descripcion": "Automatización del flujo completo de pago en bolívares por transferencia bancaria desde el portal web de Mercantil (mismo banco y otros bancos, según los datos de la orden), incluyendo el manejo de clave temporal (OTP) cuando el banco la solicite y eliminando la dependencia del emulador Android."
     },
     {
       "titulo": "Gestión de sesión y recuperación",
@@ -80,7 +80,7 @@
     "Plazo de desarrollo: 7 días contados desde el pago inicial y disponibilidad de la cuenta de prueba de Mercantil Web.",
     "Garantía: 2 semanas (14 días) una vez puesto en producción para ajustes de estabilidad y corrección de fallas funcionales del driver.",
     "Alcance exclusivo para órdenes BUY mediante transferencia bancaria en Mercantil en Línea (Web).",
-    "Seguridad / Clave temporal (OTP): cubre el flujo web estándar con dispositivo de confianza o ingreso asistido si el banco solicita clave temporal. Si el banco exigiera automatizar lectura de correo/SMS para OTP en cada transferencia, ese módulo se evalúa y cotiza aparte.",
+    "Seguridad / Clave temporal (OTP): incluida dentro del alcance del flujo de transferencia BUY en Mercantil en Línea (el cliente provee acceso al canal configurado para recibir la clave temporal).",
     "Fuera de alcance: flujo de ventas (SELL), verificación automática de movimientos entrantes, Pago Móvil en Mercantil Web, otros bancos y evasión de captchas o controles de seguridad del banco.",
     "Si Mercantil realiza cambios en su portal web o medidas de seguridad después del período de garantía de 2 semanas, los ajustes posteriores se cotizan por separado.",
     "El cliente asume los términos de uso y eventuales límites o bloqueos aplicados por la entidad bancaria.",
