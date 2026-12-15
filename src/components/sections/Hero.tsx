@@ -8,7 +8,7 @@ const CONTENT = {
     kicker: "Ingeniería de Software & IA — Venezuela y LATAM",
     title: "Software a medida y automatización con IA para empresas.",
     subtitle:
-      "Diseñamos plataformas web en Next.js y TypeScript, conectamos tu CRM, ERP y WhatsApp por API y desplegamos agentes de IA que operan 24/7.",
+      "Creamos software a medida, automatizamos tus procesos clave con IA y construimos tu presencia digital para que vendas más con menos esfuerzo operativo.",
     primaryCTA: "Hablar por WhatsApp",
     secondaryCTA: "Ver servicios",
     microCopy: "Respuesta directa en minutos · Sin formularios",
@@ -17,7 +17,7 @@ const CONTENT = {
     kicker: "Software Engineering & AI — LATAM & Global",
     title: "Custom software and AI automation built to scale.",
     subtitle:
-      "We engineer Next.js & TypeScript web platforms, integrate your CRM, ERP, and WhatsApp via API, and deploy 24/7 AI agents.",
+      "We build custom software, automate your core workflows with AI, and strengthen your digital presence so you sell more with less operational overhead.",
     primaryCTA: "Chat on WhatsApp",
     secondaryCTA: "View services",
     microCopy: "Direct response in minutes · No forms",
