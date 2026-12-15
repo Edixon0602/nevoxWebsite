@@ -1,0 +1,94 @@
+{
+  "slug": "atomia-mercantil-web",
+  "titulo": "Driver Mercantil Web — Pagos BUY por transferencia",
+  "proyecto": "Automatización bancaria web para atomIA",
+  "cliente": "",
+  "resumen": "Actualmente los pagos por Mercantil dependen de la aplicación móvil en emulador Android, lo que exige más recursos en el equipo del operador y es más sensible a desconexiones o fallas de interfaz. Este desarrollo incorpora un driver para Mercantil en Línea (versión web) dedicado a ejecutar transferencias en órdenes BUY directamente desde navegador, con mayor velocidad, menor consumo de RAM y CPU, e integración completa con el agente actual de atomIA.",
+  "alcance": [
+    {
+      "titulo": "Transferencias BUY en Mercantil en Línea (Web)",
+      "descripcion": "Automatización del flujo de pago en bolívares por transferencia bancaria desde el portal web de Mercantil (mismo banco y otros bancos, según los datos de la orden), eliminando la dependencia del emulador Android para esta operación."
+    },
+    {
+      "titulo": "Gestión de sesión y recuperación",
+      "descripcion": "Ejecución sobre una sesión de navegador dedicada con detección de inactividad, cierres de sesión y reconexión controlada para mantener la operación continua."
+    },
+    {
+      "titulo": "Referencia, comprobante e integración con atomIA",
+      "descripcion": "Extracción del número de referencia, captura limpia del comprobante bancario y reporte automático al flujo de la orden dentro del agente y panel actuales."
+    },
+    {
+      "titulo": "Validaciones de seguridad y control de errores",
+      "descripcion": "Detección de saldo insuficiente, datos bancarios inválidos, límites o caídas temporales del portal, evitando transferencias duplicadas y marcando para revisión solo los casos que requieran intervención."
+    },
+    {
+      "titulo": "Empaquetado y publicación vía OTA",
+      "descripcion": "Integración del driver en el agente local actual y publicación mediante actualización OTA para los operadores, sin necesidad de reinstalar desde cero."
+    }
+  ],
+  "entregables": [
+    {
+      "titulo": "Driver Mercantil Web operativo",
+      "descripcion": "Módulo integrado al agente local de atomIA capaz de ejecutar transferencias BUY desde Mercantil en Línea."
+    },
+    {
+      "titulo": "Pruebas con transferencias reales",
+      "descripcion": "Validación de punta a punta con cuenta de pruebas: envío de transferencia, captura de comprobante y registro de referencia."
+    },
+    {
+      "titulo": "Despliegue OTA en producción",
+      "descripcion": "Versión publicada para los equipos de los operadores junto con instrucciones breves de activación."
+    },
+    {
+      "titulo": "Garantía de 2 semanas en producción",
+      "descripcion": "Acompañamiento durante 14 días desde la puesta en producción para ajustes de estabilidad y correcciones del driver."
+    }
+  ],
+  "stack": [],
+  "tiempo": "7 días",
+  "inversion": 190,
+  "moneda": "USD",
+  "pagos": [
+    {
+      "etiqueta": "50% al iniciar el proyecto",
+      "monto": 95
+    },
+    {
+      "etiqueta": "50% contra entrega en producción",
+      "monto": 95
+    }
+  ],
+  "fases": [
+    {
+      "periodo": "Días 1–2",
+      "titulo": "Mapeo del portal y manejo de sesión",
+      "detalle": "Análisis del flujo real de Mercantil en Línea con la cuenta de pruebas, inicio de sesión, persistencia y detección de estados."
+    },
+    {
+      "periodo": "Días 3–5",
+      "titulo": "Desarrollo del driver y comprobantes",
+      "detalle": "Implementación de transferencias BUY, validación de errores, extracción de referencia, captura de comprobante e integración con la cola del agente."
+    },
+    {
+      "periodo": "Días 6–7",
+      "titulo": "Pruebas reales y publicación OTA",
+      "detalle": "Ejecución de transferencias reales de validación, ajustes finales y publicación en producción."
+    }
+  ],
+  "condiciones": [
+    "Inversión total: $190 USD, en 2 pagos: $95 al iniciar y $95 contra entrega en producción.",
+    "Plazo de desarrollo: 7 días contados desde el pago inicial y disponibilidad de la cuenta de prueba de Mercantil Web.",
+    "Garantía: 2 semanas (14 días) una vez puesto en producción para ajustes de estabilidad y corrección de fallas funcionales del driver.",
+    "Alcance exclusivo para órdenes BUY mediante transferencia bancaria en Mercantil en Línea (Web).",
+    "Seguridad / Clave temporal (OTP): cubre el flujo web estándar con dispositivo de confianza o ingreso asistido si el banco solicita clave temporal. Si el banco exigiera automatizar lectura de correo/SMS para OTP en cada transferencia, ese módulo se evalúa y cotiza aparte.",
+    "Fuera de alcance: flujo de ventas (SELL), verificación automática de movimientos entrantes, Pago Móvil en Mercantil Web, otros bancos y evasión de captchas o controles de seguridad del banco.",
+    "Si Mercantil realiza cambios en su portal web o medidas de seguridad después del período de garantía de 2 semanas, los ajustes posteriores se cotizan por separado.",
+    "El cliente asume los términos de uso y eventuales límites o bloqueos aplicados por la entidad bancaria.",
+    "Propuesta válida por 15 días desde su emisión."
+  ],
+  "estado": "enviada",
+  "creada": "2026-12-15",
+  "validaHasta": "2026-12-30",
+  "aceptacion": null,
+  "passwordHash": "c900d44b58e0557b2db7a394eecd7fa998c0fba9d7e11e97a55e31672a516600"
+}
