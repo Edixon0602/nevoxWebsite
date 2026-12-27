@@ -4,7 +4,7 @@ import { Metadata } from "next";
 import { absoluteUrl } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: "Términos y Condiciones | Nevox",
+  title: "Términos y Condiciones de Servicios Tecnológicos | Nevox",
   description: "Términos y condiciones de uso de los servicios de Nevox.",
   robots: { index: false, follow: true },
   alternates: {
@@ -16,7 +16,7 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
-    title: "Términos y Condiciones | Nevox",
+    title: "Términos y Condiciones de Servicios Tecnológicos | Nevox",
     description: "Términos y condiciones de uso de los servicios de Nevox.",
     url: absoluteUrl('/terminos'),
     siteName: "Nevox",

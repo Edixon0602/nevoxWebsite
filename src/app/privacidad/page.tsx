@@ -4,7 +4,7 @@ import { Metadata } from "next";
 import { absoluteUrl } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: "Política de Privacidad | Nevox",
+  title: "Política de Privacidad y Protección de Datos | Nevox",
   description: "Política de privacidad y tratamiento de datos de Nevox.",
   robots: { index: false, follow: true },
   alternates: {
@@ -16,7 +16,7 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
-    title: "Política de Privacidad | Nevox",
+    title: "Política de Privacidad y Protección de Datos | Nevox",
     description: "Política de privacidad y tratamiento de datos de Nevox.",
     url: absoluteUrl('/privacidad'),
     siteName: "Nevox",

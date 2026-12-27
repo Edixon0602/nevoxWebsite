@@ -4,7 +4,7 @@ import { Navbar } from "@/components/layout/Navbar";
 import { Footer } from "@/components/layout/Footer";
 
 export const metadata: Metadata = {
-  title: "Privacy Policy | Nevox",
+  title: "Privacy Policy and Data Protection Standards | Nevox",
   description: "Nevox privacy policy and data protection practices.",
   robots: { index: false, follow: true },
   alternates: {
@@ -16,7 +16,7 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
-    title: "Privacy Policy | Nevox",
+    title: "Privacy Policy and Data Protection Standards | Nevox",
     description: "Nevox privacy policy and data protection practices.",
     url: absoluteUrl('/en/privacidad'),
     siteName: "Nevox",

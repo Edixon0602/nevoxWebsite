@@ -39,7 +39,7 @@ const FALLBACK_HOME_FAQS_EN = [
 ] as const;
 
 export const metadata: Metadata = {
-  title: "Nevox | Custom Software, Automation & AI",
+  title: "Nevox | Custom Software Development, AI Automation & Growth",
   description: "Agency specializing in custom software development, process automation, and AI integrations for businesses.",
   alternates: {
     canonical: '/en',
@@ -50,7 +50,7 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
-    title: "Nevox | Custom Software, Automation & AI",
+    title: "Nevox | Custom Software Development, AI Automation & Growth",
     description: "Custom software development, workflow automation, and AI integrations for scaling businesses.",
     url: absoluteUrl('/en'),
     siteName: "Nevox",

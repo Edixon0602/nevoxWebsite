@@ -4,7 +4,7 @@ import { Navbar } from "@/components/layout/Navbar";
 import { Footer } from "@/components/layout/Footer";
 
 export const metadata: Metadata = {
-  title: "Terms and Conditions | Nevox",
+  title: "Terms and Conditions for Technology Services | Nevox",
   description: "Terms and conditions governing the use of Nevox website and services.",
   robots: { index: false, follow: true },
   alternates: {
@@ -16,7 +16,7 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
-    title: "Terms and Conditions | Nevox",
+    title: "Terms and Conditions for Technology Services | Nevox",
     description: "Terms and conditions governing the use of Nevox website and services.",
     url: absoluteUrl('/en/terminos'),
     siteName: "Nevox",

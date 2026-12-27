@@ -1,4 +1,5 @@
 import { Metadata } from "next";
+import Link from "next/link";
 import { absoluteUrl } from "@/lib/site";
 import { Navbar } from "@/components/layout/Navbar";
 import { Footer } from "@/components/layout/Footer";
@@ -136,6 +137,177 @@ export default function MarketingDigital_EN() {
           </div>
         </SectionWrapper>
 
+        {/* 3-Stage Growth & Attribution System */}
+        <SectionWrapper size="default">
+          <div className="flex flex-col gap-4 mb-16">
+            <span className="text-xs font-semibold uppercase tracking-[0.2em] text-accent">
+              Growth Architecture
+            </span>
+            <h2 className="font-display text-4xl md:text-5xl font-bold tracking-tight text-text-primary max-w-2xl">
+              3-Stage Growth &amp; Attribution System
+            </h2>
+            <p className="text-text-secondary leading-relaxed max-w-2xl">
+              We align creative production, paid acquisition, and CRM attribution into one closed-loop revenue system so every dollar of ad spend is traceable to qualified pipeline.
+            </p>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-6 lg:gap-8">
+            <Card innerClassName="flex flex-col gap-4">
+              <span className="text-xs font-semibold uppercase tracking-widest text-accent">
+                Stage 1
+              </span>
+              <h3 className="font-display text-2xl font-bold text-text-primary">
+                Offer &amp; Positioning Audit
+              </h3>
+              <p className="text-text-secondary leading-relaxed">
+                We analyze your unit economics, ideal customer profile, competitor messaging, and landing experience. Before launching campaigns, we sharpen your value proposition and set up clean Pixel and Conversions API tracking.
+              </p>
+            </Card>
+
+            <Card innerClassName="flex flex-col gap-4">
+              <span className="text-xs font-semibold uppercase tracking-widest text-accent">
+                Stage 2
+              </span>
+              <h3 className="font-display text-2xl font-bold text-text-primary">
+                Creative Production &amp; Meta Ads Testing
+              </h3>
+              <p className="text-text-secondary leading-relaxed">
+                We script, produce, and edit high-retention Reels, Shorts, and static ad angles, then run structured creative tests in Meta Ads to isolate winning hooks, lower cost per qualified conversation, and scale budget safely.
+              </p>
+            </Card>
+
+            <Card innerClassName="flex flex-col gap-4">
+              <span className="text-xs font-semibold uppercase tracking-widest text-accent">
+                Stage 3
+              </span>
+              <h3 className="font-display text-2xl font-bold text-text-primary">
+                WhatsApp &amp; CRM Lead Conversion
+              </h3>
+              <p className="text-text-secondary leading-relaxed">
+                Instead of letting leads go cold in an inbox, we route ad traffic into WhatsApp Business and your CRM with automated qualification, follow-up sequences, and revenue attribution back to the exact campaign that generated the deal.
+              </p>
+            </Card>
+          </div>
+        </SectionWrapper>
+
+        {/* FAQ */}
+        <SectionWrapper size="default" className="bg-surface/30">
+          <div className="flex flex-col gap-4 mb-16">
+            <span className="text-xs font-semibold uppercase tracking-[0.2em] text-accent">
+              Frequently Asked Questions
+            </span>
+            <h2 className="font-display text-4xl md:text-5xl font-bold tracking-tight text-text-primary max-w-2xl">
+              How Our Growth Retainers Work
+            </h2>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-6 lg:gap-8">
+            <Card innerClassName="flex flex-col gap-3">
+              <h3 className="font-display text-xl font-bold text-text-primary">
+                What monthly deliverables are included?
+              </h3>
+              <p className="text-text-secondary leading-relaxed">
+                Depending on your tier, monthly deliverables include strategic content calendars, scripted and edited short-form Reels/TikToks, static ad creatives, full Meta Ads campaign management, landing page optimization, and bi-weekly ROI reporting.
+              </p>
+            </Card>
+
+            <Card innerClassName="flex flex-col gap-3">
+              <h3 className="font-display text-xl font-bold text-text-primary">
+                How do ad spend and management fees work?
+              </h3>
+              <p className="text-text-secondary leading-relaxed">
+                Your ad spend is paid directly to Meta from your own Business Manager account for 100% billing transparency. Our monthly management fee covers strategy, creative production, media buying, and funnel optimization—starting from $750 USD/month.
+              </p>
+            </Card>
+
+            <Card innerClassName="flex flex-col gap-3">
+              <h3 className="font-display text-xl font-bold text-text-primary">
+                What is the expected ramp time to see measurable results?
+              </h3>
+              <p className="text-text-secondary leading-relaxed">
+                Tracking, offer alignment, and initial ad campaigns go live within the first 10 to 14 days. Weeks 3 to 6 focus on creative testing and audience calibration, with predictable cost-per-lead optimization compounding by month two.
+              </p>
+            </Card>
+
+            <Card innerClassName="flex flex-col gap-3">
+              <h3 className="font-display text-xl font-bold text-text-primary">
+                How do you integrate WhatsApp and CRM automation?
+              </h3>
+              <p className="text-text-secondary leading-relaxed">
+                Because Nevox also builds custom automation and AI agents, we can connect your Click-to-WhatsApp ads directly to an intelligent qualification bot and sync every lead, tag, and deal stage into HubSpot, Pipedrive, or Odoo automatically.
+              </p>
+            </Card>
+          </div>
+        </SectionWrapper>
+
+        {/* Related Capabilities */}
+        <SectionWrapper size="default">
+          <div className="flex flex-col gap-4 mb-12">
+            <span className="text-xs font-semibold uppercase tracking-[0.2em] text-accent">
+              Integrated Engineering &amp; Growth
+            </span>
+            <h2 className="font-display text-3xl md:text-4xl font-bold tracking-tight text-text-primary max-w-2xl">
+              Related Capabilities
+            </h2>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+            <Link href="/en/automatizacion" className="group block">
+              <Card className="h-full transition-colors group-hover:border-accent/40" innerClassName="flex flex-col justify-between gap-4">
+                <div className="flex flex-col gap-2">
+                  <span className="text-xs font-semibold uppercase tracking-widest text-accent">Automation &amp; AI</span>
+                  <h3 className="font-display text-xl font-bold text-text-primary group-hover:text-accent transition-colors">
+                    AI Automation &amp; Custom Agents
+                  </h3>
+                  <p className="text-sm text-text-secondary leading-relaxed">
+                    Qualify inbound ad leads 24/7 on WhatsApp and automate CRM follow-ups with custom n8n workflows.
+                  </p>
+                </div>
+                <span className="inline-flex items-center gap-2 text-sm font-semibold text-accent">
+                  <span>Explore automation</span>
+                  <ArrowRight weight="bold" className="w-4 h-4 transition-transform group-hover:translate-x-1" />
+                </span>
+              </Card>
+            </Link>
+
+            <Link href="/en/desarrollo-software" className="group block">
+              <Card className="h-full transition-colors group-hover:border-accent/40" innerClassName="flex flex-col justify-between gap-4">
+                <div className="flex flex-col gap-2">
+                  <span className="text-xs font-semibold uppercase tracking-widest text-accent">Engineering</span>
+                  <h3 className="font-display text-xl font-bold text-text-primary group-hover:text-accent transition-colors">
+                    Custom Software Development
+                  </h3>
+                  <p className="text-sm text-text-secondary leading-relaxed">
+                    High-converting web platforms, B2B client portals, and custom SaaS products built with Next.js.
+                  </p>
+                </div>
+                <span className="inline-flex items-center gap-2 text-sm font-semibold text-accent">
+                  <span>Explore software</span>
+                  <ArrowRight weight="bold" className="w-4 h-4 transition-transform group-hover:translate-x-1" />
+                </span>
+              </Card>
+            </Link>
+
+            <Link href="/en" className="group block">
+              <Card className="h-full transition-colors group-hover:border-accent/40" innerClassName="flex flex-col justify-between gap-4">
+                <div className="flex flex-col gap-2">
+                  <span className="text-xs font-semibold uppercase tracking-widest text-accent">Overview</span>
+                  <h3 className="font-display text-xl font-bold text-text-primary group-hover:text-accent transition-colors">
+                    Nevox Technology &amp; Growth Hub
+                  </h3>
+                  <p className="text-sm text-text-secondary leading-relaxed">
+                    See how our software engineering, AI automation, and digital marketing teams work together.
+                  </p>
+                </div>
+                <span className="inline-flex items-center gap-2 text-sm font-semibold text-accent">
+                  <span>Back to home</span>
+                  <ArrowRight weight="bold" className="w-4 h-4 transition-transform group-hover:translate-x-1" />
+                </span>
+              </Card>
+            </Link>
+          </div>
+        </SectionWrapper>
+
         {/* Bottom CTA */}
         <SectionWrapper size="default">
           <div className="rounded-3xl border border-white/10 bg-surface/60 p-8 md:p-14 flex flex-col md:flex-row items-start md:items-center justify-between gap-8">
@@ -170,6 +342,29 @@ export default function MarketingDigital_EN() {
             provider: { "@type": "Organization", name: "Nevox" },
             areaServed: ["Venezuela", "LATAM"],
             serviceType: "Digital Marketing & Social Media Management",
+          }),
+        }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify({
+            "@context": "https://schema.org",
+            "@type": "BreadcrumbList",
+            itemListElement: [
+              {
+                "@type": "ListItem",
+                position: 1,
+                name: "Home",
+                item: absoluteUrl("/en"),
+              },
+              {
+                "@type": "ListItem",
+                position: 2,
+                name: "Digital Marketing",
+                item: absoluteUrl("/en/marketing-digital"),
+              },
+            ],
           }),
         }}
       />

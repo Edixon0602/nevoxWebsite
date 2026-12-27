@@ -4,7 +4,7 @@ import { Footer } from '@/components/layout/Footer'
 import { SectionWrapper } from '@/components/ui/SectionWrapper'
 
 export const metadata: Metadata = {
-  title: 'Blog | Nevox',
+  title: 'Software Development, AI & Automation Blog | Nevox',
   description: 'Software development, AI, and workflow automation resources.',
   robots: {
     index: false,
