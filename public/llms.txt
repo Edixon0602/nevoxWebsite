@@ -17,6 +17,8 @@
 - [Integración de APIs entre CRM, ERP y WhatsApp en Venezuela: Arquitectura y Costos](https://nevox.pro/blog/integracion-apis-crm-erp-whatsapp-venezuela)
 - [Next.js y TypeScript para Aplicaciones Empresariales en Venezuela: Ventajas, Arquitectura y ROI](https://nevox.pro/blog/nextjs-typescript-aplicaciones-empresariales-venezuela)
 - [Cómo Desarrollar un MVP de Software B2B en Venezuela en 6 a 8 Semanas](https://nevox.pro/blog/como-desarrollar-mvp-software-b2b-venezuela)
+- [Software de Inventario y Pedidos Multimoneda para Distribuidoras en Venezuela](https://nevox.pro/blog/software-inventario-pedidos-multimoneda-distribuidoras-venezuela)
+- [Cómo Conectar Saint, Profit Plus u Odoo con WhatsApp vía API en Venezuela](https://nevox.pro/blog/conectar-saint-profit-plus-odoo-whatsapp-api-venezuela)
 
 ### Automatización & Inteligencia Artificial
 - [Agencia de Inteligencia Artificial en Venezuela: Qué Hacemos y Por Qué Importa](https://nevox.pro/blog/agencia-ia-inteligencia-artificial-venezuela)
@@ -29,6 +31,7 @@
 - [Gestión de Redes Sociales en Venezuela: Estrategia, Costos y Qué Exigir en 2026](https://nevox.pro/blog/gestion-de-redes-sociales-venezuela)
 - [Marketing Digital en Venezuela: Guía Completa de Canales, Meta Ads y ROI](https://nevox.pro/blog/marketing-digital-venezuela-guia-completa)
 - [Cómo Elegir una Agencia de Marketing Digital en Venezuela sin Perder Presupuesto](https://nevox.pro/blog/agencia-de-marketing-venezuela)
+- [Paquetes y Precios de Marketing Digital y Redes Sociales en Venezuela](https://nevox.pro/blog/paquetes-precios-marketing-digital-redes-sociales-venezuela)
 
 ## Blog
 - [Blog](https://nevox.pro/blog): Artículos sobre desarrollo de software, automatización e inteligencia artificial aplicada a negocios.

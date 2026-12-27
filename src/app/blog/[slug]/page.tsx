@@ -21,9 +21,11 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const resolvedParams = await params
   const post = getBlogPost(resolvedParams.slug)
   if (!post) return {}
-  
+
+  const pageTitle = post.meta.title.length <= 54 ? `${post.meta.title} | Nevox` : post.meta.title
+
   return {
-    title: `${post.meta.title} | Nevox`,
+    title: pageTitle,
     description: post.meta.description,
     openGraph: {
       title: post.meta.title,
@@ -100,6 +102,25 @@ export default async function BlogPostPage({ params }: Props) {
     ]
   }
 
+  const currentTags = new Set(post.meta.tags ?? [])
+  const relatedPosts = getBlogPosts()
+    .filter((p) => p.slug !== resolvedParams.slug)
+    .map((p) => ({
+      post: p,
+      overlap: (p.tags ?? []).filter((tag) => currentTags.has(tag)).length,
+    }))
+    .sort((a, b) => {
+      if (b.overlap !== a.overlap) return b.overlap - a.overlap
+      return new Date(b.post.date).getTime() - new Date(a.post.date).getTime()
+    })
+    .slice(0, 3)
+    .map(({ post: p }) => ({
+      slug: p.slug,
+      title: p.title,
+      description: p.description,
+      tags: p.tags ?? [],
+    }))
+
   return (
     <>
       <script
@@ -110,7 +131,7 @@ export default async function BlogPostPage({ params }: Props) {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }}
       />
-      <BlogLayout frontMatter={post.meta}>
+      <BlogLayout frontMatter={post.meta} relatedPosts={relatedPosts}>
         <MDXRemote 
           source={post.content} 
           options={{

@@ -6,6 +6,7 @@ import { Footer } from "@/components/layout/Footer";
 export const metadata: Metadata = {
   title: "Privacy Policy | Nevox",
   description: "Nevox privacy policy and data protection practices.",
+  robots: { index: false, follow: true },
   alternates: {
     canonical: '/en/privacidad',
     languages: {

@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { absoluteUrl } from "@/lib/site";
 import { Navbar } from "@/components/layout/Navbar";
 import { Footer } from "@/components/layout/Footer";
@@ -22,7 +23,7 @@ export default function Automatizacion() {
           
           <div className="relative z-10 flex flex-col gap-6 max-w-4xl">
             <h1 className="font-display text-5xl md:text-7xl font-bold tracking-tight text-text-primary leading-[1.08]">
-              Automatización de procesos y agentes de IA para empresas.
+              Agencia de automatización con IA y agentes inteligentes para empresas.
             </h1>
             <p className="text-lg md:text-xl text-text-secondary leading-relaxed text-balance max-w-2xl mb-4">
               Reemplazamos tareas manuales repetitivas conectando tus herramientas existentes, integrando flujos con n8n y desplegando modelos de IA entrenados con los datos de tu negocio.
@@ -97,6 +98,195 @@ export default function Automatizacion() {
               </p>
             </Card>
 
+          </div>
+        </SectionWrapper>
+
+        {/* Implementation Sprints */}
+        <SectionWrapper size="default">
+          <div className="flex flex-col gap-4 mb-16">
+            <span className="text-xs font-semibold uppercase tracking-[0.2em] text-accent">
+              Metodología de implementación
+            </span>
+            <h2 className="font-display text-4xl md:text-5xl font-bold tracking-tight text-text-primary max-w-2xl">
+              Cómo implementamos en 3 sprints
+            </h2>
+            <p className="text-text-secondary leading-relaxed max-w-2xl">
+              Pasamos del diagnóstico operativo a flujos en producción sin frenar tu operación diaria ni depender de desarrollos interminables.
+            </p>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-6 lg:gap-8">
+            <Card innerClassName="flex flex-col gap-4">
+              <span className="text-xs font-semibold uppercase tracking-widest text-accent">
+                Semana 1
+              </span>
+              <h3 className="font-display text-2xl font-bold text-text-primary">
+                Auditoría y mapa de procesos
+              </h3>
+              <p className="text-text-secondary leading-relaxed">
+                Levantamos tus cuellos de botella en ventas, soporte y administración. Definimos qué tareas automatizar primero, qué APIs conectar y el retorno esperado por cada flujo.
+              </p>
+            </Card>
+
+            <Card innerClassName="flex flex-col gap-4">
+              <span className="text-xs font-semibold uppercase tracking-widest text-accent">
+                Semanas 2–3
+              </span>
+              <h3 className="font-display text-2xl font-bold text-text-primary">
+                Desarrollo e integración n8n, APIs e IA
+              </h3>
+              <p className="text-text-secondary leading-relaxed">
+                Construimos los flujos en n8n, entrenamos tus agentes de IA para WhatsApp con base de conocimiento propia e integramos tu CRM, ERP, hojas de cálculo y pasarelas de pago.
+              </p>
+            </Card>
+
+            <Card innerClassName="flex flex-col gap-4">
+              <span className="text-xs font-semibold uppercase tracking-widest text-accent">
+                Semana 4+
+              </span>
+              <h3 className="font-display text-2xl font-bold text-text-primary">
+                Monitoreo, métricas y escalado
+              </h3>
+              <p className="text-text-secondary leading-relaxed">
+                Validamos en vivo con casos reales, configuramos alertas ante fallos, medimos tiempos ahorrados y tasa de conversión, y preparamos el entorno para sumar nuevos departamentos.
+              </p>
+            </Card>
+          </div>
+        </SectionWrapper>
+
+        {/* FAQ */}
+        <SectionWrapper size="default" className="bg-surface/30">
+          <div className="flex flex-col gap-4 mb-16">
+            <span className="text-xs font-semibold uppercase tracking-[0.2em] text-accent">
+              Preguntas frecuentes
+            </span>
+            <h2 className="font-display text-4xl md:text-5xl font-bold tracking-tight text-text-primary max-w-2xl">
+              Dudas clave antes de automatizar
+            </h2>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-6 lg:gap-8">
+            <Card innerClassName="flex flex-col gap-3">
+              <h3 className="font-display text-xl font-bold text-text-primary">
+                ¿Cuánto tiempo toma desplegar un agente de IA o flujo RPA?
+              </h3>
+              <p className="text-text-secondary leading-relaxed">
+                Un agente de atención y calificación en WhatsApp o una automatización puntual entre CRM y facturación suele estar en producción en 2 a 3 semanas. Proyectos multi-área con integraciones ERP complejas toman entre 4 y 6 semanas.
+              </p>
+            </Card>
+
+            <Card innerClassName="flex flex-col gap-3">
+              <h3 className="font-display text-xl font-bold text-text-primary">
+                ¿Cuál es el rango de inversión en USD?
+              </h3>
+              <p className="text-text-secondary leading-relaxed">
+                Los flujos puntuales y agentes iniciales arrancan desde $600–$1,200 USD según integraciones. Ecosistemas completos con múltiples canales, dashboards y lógica personalizada se cotizan tras la auditoría inicial sin costo.
+              </p>
+            </Card>
+
+            <Card innerClassName="flex flex-col gap-3">
+              <h3 className="font-display text-xl font-bold text-text-primary">
+                ¿Con qué CRM, ERP y canales de WhatsApp se integran?
+              </h3>
+              <p className="text-text-secondary leading-relaxed">
+                Trabajamos con WhatsApp Business API oficial, HubSpot, Pipedrive, Odoo, Zoho, Google Workspace, Notion, Airtable y ERPs locales o propietarios que expongan API REST, webhooks o base de datos accesible.
+              </p>
+            </Card>
+
+            <Card innerClassName="flex flex-col gap-3">
+              <h3 className="font-display text-xl font-bold text-text-primary">
+                ¿Quién es dueño de los flujos y cómo protegen los datos?
+              </h3>
+              <p className="text-text-secondary leading-relaxed">
+                La infraestructura, credenciales y flujos en n8n quedan desplegados bajo el control de tu empresa. No entrenamos modelos públicos con tu información comercial ni retenemos tus bases de clientes en servidores de terceros sin cifrado.
+              </p>
+            </Card>
+          </div>
+        </SectionWrapper>
+
+        {/* Related Guides */}
+        <SectionWrapper size="default">
+          <div className="flex flex-col gap-4 mb-12">
+            <span className="text-xs font-semibold uppercase tracking-[0.2em] text-accent">
+              Recursos técnicos y guías
+            </span>
+            <h2 className="font-display text-3xl md:text-4xl font-bold tracking-tight text-text-primary max-w-2xl">
+              Guías relacionadas
+            </h2>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+            <Link href="/blog/que-es-agencia-automatizacion-ia" className="group block">
+              <Card className="h-full transition-colors group-hover:border-accent/40" innerClassName="flex flex-col justify-between gap-4">
+                <div className="flex flex-col gap-2">
+                  <span className="text-xs font-semibold uppercase tracking-widest text-accent">Fundamentos</span>
+                  <h3 className="font-display text-xl font-bold text-text-primary group-hover:text-accent transition-colors">
+                    Qué es una agencia de automatización con IA y cómo elegir una
+                  </h3>
+                  <p className="text-sm text-text-secondary leading-relaxed">
+                    Criterios técnicos, casos de uso reales y cómo evaluar el retorno antes de contratar.
+                  </p>
+                </div>
+                <span className="inline-flex items-center gap-2 text-sm font-semibold text-accent">
+                  <span>Leer guía</span>
+                  <ArrowRight weight="bold" className="w-4 h-4 transition-transform group-hover:translate-x-1" />
+                </span>
+              </Card>
+            </Link>
+
+            <Link href="/blog/chatbots-ia-negocios-venezuela" className="group block">
+              <Card className="h-full transition-colors group-hover:border-accent/40" innerClassName="flex flex-col justify-between gap-4">
+                <div className="flex flex-col gap-2">
+                  <span className="text-xs font-semibold uppercase tracking-widest text-accent">WhatsApp &amp; IA</span>
+                  <h3 className="font-display text-xl font-bold text-text-primary group-hover:text-accent transition-colors">
+                    Chatbots con IA para negocios en Venezuela
+                  </h3>
+                  <p className="text-sm text-text-secondary leading-relaxed">
+                    Cómo pasar de respuestas rígidas por menú a agentes que califican leads y agendan 24/7.
+                  </p>
+                </div>
+                <span className="inline-flex items-center gap-2 text-sm font-semibold text-accent">
+                  <span>Leer guía</span>
+                  <ArrowRight weight="bold" className="w-4 h-4 transition-transform group-hover:translate-x-1" />
+                </span>
+              </Card>
+            </Link>
+
+            <Link href="/blog/automatizacion-empresarial-venezuela" className="group block">
+              <Card className="h-full transition-colors group-hover:border-accent/40" innerClassName="flex flex-col justify-between gap-4">
+                <div className="flex flex-col gap-2">
+                  <span className="text-xs font-semibold uppercase tracking-widest text-accent">Operaciones</span>
+                  <h3 className="font-display text-xl font-bold text-text-primary group-hover:text-accent transition-colors">
+                    Automatización empresarial en Venezuela: procesos con mayor ROI
+                  </h3>
+                  <p className="text-sm text-text-secondary leading-relaxed">
+                    Qué procesos administrativos, comerciales y de cobranza conviene automatizar primero.
+                  </p>
+                </div>
+                <span className="inline-flex items-center gap-2 text-sm font-semibold text-accent">
+                  <span>Leer guía</span>
+                  <ArrowRight weight="bold" className="w-4 h-4 transition-transform group-hover:translate-x-1" />
+                </span>
+              </Card>
+            </Link>
+
+            <Link href="/blog/integracion-apis-crm-erp-whatsapp-venezuela" className="group block">
+              <Card className="h-full transition-colors group-hover:border-accent/40" innerClassName="flex flex-col justify-between gap-4">
+                <div className="flex flex-col gap-2">
+                  <span className="text-xs font-semibold uppercase tracking-widest text-accent">Arquitectura</span>
+                  <h3 className="font-display text-xl font-bold text-text-primary group-hover:text-accent transition-colors">
+                    Integración de APIs, CRM, ERP y WhatsApp para empresas
+                  </h3>
+                  <p className="text-sm text-text-secondary leading-relaxed">
+                    Cómo conectar tus sistemas sin duplicar carga manual ni perder trazabilidad comercial.
+                  </p>
+                </div>
+                <span className="inline-flex items-center gap-2 text-sm font-semibold text-accent">
+                  <span>Leer guía</span>
+                  <ArrowRight weight="bold" className="w-4 h-4 transition-transform group-hover:translate-x-1" />
+                </span>
+              </Card>
+            </Link>
           </div>
         </SectionWrapper>
 

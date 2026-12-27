@@ -1,4 +1,5 @@
 import { Metadata } from "next";
+import Link from "next/link";
 import { absoluteUrl } from "@/lib/site";
 import { Navbar } from "@/components/layout/Navbar";
 import { Footer } from "@/components/layout/Footer";
@@ -133,6 +134,195 @@ export default function MarketingDigital() {
                 Conectamos tus campañas y redes directamente con WhatsApp Business, landing pages de alta conversión y tu CRM para capturar, calificar y hacer seguimiento automático a cada prospecto sin perder oportunidades.
               </p>
             </Card>
+          </div>
+        </SectionWrapper>
+
+        {/* Growth System in 3 Stages */}
+        <SectionWrapper size="default">
+          <div className="flex flex-col gap-4 mb-16">
+            <span className="text-xs font-semibold uppercase tracking-[0.2em] text-accent">
+              Cómo escalamos tus ventas
+            </span>
+            <h2 className="font-display text-4xl md:text-5xl font-bold tracking-tight text-text-primary max-w-2xl">
+              Sistema Growth en 3 etapas
+            </h2>
+            <p className="text-text-secondary leading-relaxed max-w-2xl">
+              Alineamos oferta, creatividad y pauta pagada con la capacidad real de cierre de tu equipo comercial.
+            </p>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-6 lg:gap-8">
+            <Card innerClassName="flex flex-col gap-4">
+              <span className="text-xs font-semibold uppercase tracking-widest text-accent">
+                Etapa 01
+              </span>
+              <h3 className="font-display text-2xl font-bold text-text-primary">
+                Diagnóstico y oferta
+              </h3>
+              <p className="text-text-secondary leading-relaxed">
+                Auditamos tu posicionamiento, márgenes y cliente ideal. Definimos ángulos de venta claros, guiones base y la arquitectura del embudo para atraer prospectos con intención real de compra.
+              </p>
+            </Card>
+
+            <Card innerClassName="flex flex-col gap-4">
+              <span className="text-xs font-semibold uppercase tracking-widest text-accent">
+                Etapa 02
+              </span>
+              <h3 className="font-display text-2xl font-bold text-text-primary">
+                Producción de contenido + pauta Meta Ads
+              </h3>
+              <p className="text-text-secondary leading-relaxed">
+                Creamos piezas de video vertical, diseños y copies orientados a conversión. Lanzamos campañas estructuradas en Meta Ads con testeo continuo de creativos, píxel y Conversions API.
+              </p>
+            </Card>
+
+            <Card innerClassName="flex flex-col gap-4">
+              <span className="text-xs font-semibold uppercase tracking-widest text-accent">
+                Etapa 03
+              </span>
+              <h3 className="font-display text-2xl font-bold text-text-primary">
+                Captura y cierre medible en WhatsApp y CRM
+              </h3>
+              <p className="text-text-secondary leading-relaxed">
+                Cada clic aterriza en un flujo ordenado hacia WhatsApp Business o landing page conectado a tu CRM, permitiéndote medir costo por lead calificado, tasa de cierre y retorno real.
+              </p>
+            </Card>
+          </div>
+        </SectionWrapper>
+
+        {/* FAQ */}
+        <SectionWrapper size="default" className="bg-surface/30">
+          <div className="flex flex-col gap-4 mb-16">
+            <span className="text-xs font-semibold uppercase tracking-[0.2em] text-accent">
+              Preguntas frecuentes
+            </span>
+            <h2 className="font-display text-4xl md:text-5xl font-bold tracking-tight text-text-primary max-w-2xl">
+              Lo que debes saber antes de empezar
+            </h2>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-6 lg:gap-8">
+            <Card innerClassName="flex flex-col gap-3">
+              <h3 className="font-display text-xl font-bold text-text-primary">
+                ¿Qué incluyen los planes mensuales de marketing digital?
+              </h3>
+              <p className="text-text-secondary leading-relaxed">
+                Incluyen estrategia comercial mensual, guionización y edición de Reels/Shorts, diseño gráfico para feed y anuncios, gestión y optimización de campañas en Meta Ads, y reportes ejecutivos enfocados en leads y ventas.
+              </p>
+            </Card>
+
+            <Card innerClassName="flex flex-col gap-3">
+              <h3 className="font-display text-xl font-bold text-text-primary">
+                ¿Cómo se maneja el presupuesto de pauta en Meta Ads?
+              </h3>
+              <p className="text-text-secondary leading-relaxed">
+                La inversión publicitaria se paga directamente desde la cuenta publicitaria de tu empresa a Meta, con total transparencia. Nosotros administramos la estrategia, segmentación y optimización diaria para maximizar cada dólar invertido.
+              </p>
+            </Card>
+
+            <Card innerClassName="flex flex-col gap-3">
+              <h3 className="font-display text-xl font-bold text-text-primary">
+                ¿En cuánto tiempo se ven leads reales?
+              </h3>
+              <p className="text-text-secondary leading-relaxed">
+                Las primeras conversaciones calificadas por pauta en Meta Ads llegan durante las primeras 2 semanas tras el lanzamiento. Entre los días 30 y 60 optimizamos los creativos ganadores para estabilizar el costo por adquisición.
+              </p>
+            </Card>
+
+            <Card innerClassName="flex flex-col gap-3">
+              <h3 className="font-display text-xl font-bold text-text-primary">
+                ¿Cómo se integra con WhatsApp e inteligencia artificial?
+              </h3>
+              <p className="text-text-secondary leading-relaxed">
+                Podemos conectar tus campañas directamente con agentes de IA en WhatsApp y tu CRM para responder en segundos, filtrar curiosos, agendar citas y asegurar que ningún lead pagado se pierda por falta de seguimiento.
+              </p>
+            </Card>
+          </div>
+        </SectionWrapper>
+
+        {/* Related Guides */}
+        <SectionWrapper size="default">
+          <div className="flex flex-col gap-4 mb-12">
+            <span className="text-xs font-semibold uppercase tracking-[0.2em] text-accent">
+              Estrategia y presupuestos
+            </span>
+            <h2 className="font-display text-3xl md:text-4xl font-bold tracking-tight text-text-primary max-w-2xl">
+              Guías relacionadas
+            </h2>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+            <Link href="/blog/paquetes-precios-marketing-digital-redes-sociales-venezuela" className="group block">
+              <Card className="h-full transition-colors group-hover:border-accent/40" innerClassName="flex flex-col justify-between gap-4">
+                <div className="flex flex-col gap-2">
+                  <span className="text-xs font-semibold uppercase tracking-widest text-accent">Inversión</span>
+                  <h3 className="font-display text-xl font-bold text-text-primary group-hover:text-accent transition-colors">
+                    Paquetes y precios de marketing digital y redes en Venezuela
+                  </h3>
+                  <p className="text-sm text-text-secondary leading-relaxed">
+                    Qué debe incluir una tarifa mensual seria, cuánto destinar a pauta y cómo evitar métricas vacías.
+                  </p>
+                </div>
+                <span className="inline-flex items-center gap-2 text-sm font-semibold text-accent">
+                  <span>Leer guía</span>
+                  <ArrowRight weight="bold" className="w-4 h-4 transition-transform group-hover:translate-x-1" />
+                </span>
+              </Card>
+            </Link>
+
+            <Link href="/blog/gestion-de-redes-sociales-venezuela" className="group block">
+              <Card className="h-full transition-colors group-hover:border-accent/40" innerClassName="flex flex-col justify-between gap-4">
+                <div className="flex flex-col gap-2">
+                  <span className="text-xs font-semibold uppercase tracking-widest text-accent">Redes Sociales</span>
+                  <h3 className="font-display text-xl font-bold text-text-primary group-hover:text-accent transition-colors">
+                    Gestión de redes sociales en Venezuela orientada a ventas
+                  </h3>
+                  <p className="text-sm text-text-secondary leading-relaxed">
+                    Cómo estructurar Instagram y TikTok para generar demanda constante y no solo alcance sin retorno.
+                  </p>
+                </div>
+                <span className="inline-flex items-center gap-2 text-sm font-semibold text-accent">
+                  <span>Leer guía</span>
+                  <ArrowRight weight="bold" className="w-4 h-4 transition-transform group-hover:translate-x-1" />
+                </span>
+              </Card>
+            </Link>
+
+            <Link href="/blog/marketing-digital-venezuela-guia-completa" className="group block">
+              <Card className="h-full transition-colors group-hover:border-accent/40" innerClassName="flex flex-col justify-between gap-4">
+                <div className="flex flex-col gap-2">
+                  <span className="text-xs font-semibold uppercase tracking-widest text-accent">Guía Completa</span>
+                  <h3 className="font-display text-xl font-bold text-text-primary group-hover:text-accent transition-colors">
+                    Marketing digital en Venezuela: guía completa para empresas
+                  </h3>
+                  <p className="text-sm text-text-secondary leading-relaxed">
+                    Canales que mejor funcionan, costos de adquisición y cómo conectar pauta con WhatsApp y CRM.
+                  </p>
+                </div>
+                <span className="inline-flex items-center gap-2 text-sm font-semibold text-accent">
+                  <span>Leer guía</span>
+                  <ArrowRight weight="bold" className="w-4 h-4 transition-transform group-hover:translate-x-1" />
+                </span>
+              </Card>
+            </Link>
+
+            <Link href="/blog/agencia-de-marketing-venezuela" className="group block">
+              <Card className="h-full transition-colors group-hover:border-accent/40" innerClassName="flex flex-col justify-between gap-4">
+                <div className="flex flex-col gap-2">
+                  <span className="text-xs font-semibold uppercase tracking-widest text-accent">Selección</span>
+                  <h3 className="font-display text-xl font-bold text-text-primary group-hover:text-accent transition-colors">
+                    Cómo elegir una agencia de marketing en Venezuela
+                  </h3>
+                  <p className="text-sm text-text-secondary leading-relaxed">
+                    Señales de alerta, entregables clave y preguntas que debes hacer antes de firmar un retainer.
+                  </p>
+                </div>
+                <span className="inline-flex items-center gap-2 text-sm font-semibold text-accent">
+                  <span>Leer guía</span>
+                  <ArrowRight weight="bold" className="w-4 h-4 transition-transform group-hover:translate-x-1" />
+                </span>
+              </Card>
+            </Link>
           </div>
         </SectionWrapper>
 

@@ -1,9 +1,17 @@
+import Link from "next/link"
 import { Navbar } from "@/components/layout/Navbar"
 import { Footer } from "@/components/layout/Footer"
 import { SectionWrapper } from "@/components/ui/SectionWrapper"
 import { WhatsAppLink } from "@/components/ui/WhatsAppLink"
-import { WhatsappLogo } from "@phosphor-icons/react/dist/ssr"
+import { ArrowRight, WhatsappLogo } from "@phosphor-icons/react/dist/ssr"
 import { AuthorBio } from "./AuthorBio"
+
+interface RelatedPost {
+  slug: string
+  title: string
+  description: string
+  tags: string[]
+}
 
 interface BlogLayoutProps {
   children: React.ReactNode
@@ -15,9 +23,10 @@ interface BlogLayoutProps {
     tags: string[]
     image?: string
   }
+  relatedPosts?: RelatedPost[]
 }
 
-export function BlogLayout({ children, frontMatter }: BlogLayoutProps) {
+export function BlogLayout({ children, frontMatter, relatedPosts }: BlogLayoutProps) {
   const publishedDate = new Date(frontMatter.date).toLocaleDateString('es-VE', { year: 'numeric', month: 'long', day: 'numeric' })
   const updatedDate = frontMatter.lastUpdated ? new Date(frontMatter.lastUpdated).toLocaleDateString('es-VE', { year: 'numeric', month: 'long', day: 'numeric' }) : null
 
@@ -29,6 +38,19 @@ export function BlogLayout({ children, frontMatter }: BlogLayoutProps) {
         <SectionWrapper size="default" className="pt-32 pb-16 md:pt-40 md:pb-24">
           <article className="max-w-3xl mx-auto w-full">
             <header className="flex flex-col gap-6 mb-12">
+              <nav aria-label="Breadcrumb" className="flex items-center gap-2 text-xs sm:text-sm text-text-tertiary flex-wrap">
+                <Link href="/" className="hover:text-text-primary transition-colors">
+                  Inicio
+                </Link>
+                <span aria-hidden="true">/</span>
+                <Link href="/blog" className="hover:text-text-primary transition-colors">
+                  Blog
+                </Link>
+                <span aria-hidden="true">/</span>
+                <span className="text-text-secondary truncate max-w-[260px] sm:max-w-md" aria-current="page">
+                  {frontMatter.title}
+                </span>
+              </nav>
               <div className="flex gap-2 flex-wrap">
                 {frontMatter.tags.map(tag => (
                   <span key={tag} className="text-xs font-mono font-medium text-accent bg-accent/[0.08] border border-accent/20 px-2.5 py-1 rounded-md">
@@ -72,6 +94,44 @@ export function BlogLayout({ children, frontMatter }: BlogLayoutProps) {
                 <span>Consultar por WhatsApp</span>
               </WhatsAppLink>
             </div>
+
+            {relatedPosts && relatedPosts.length > 0 && (
+              <section aria-labelledby="related-posts-heading" className="mt-14">
+                <h2
+                  id="related-posts-heading"
+                  className="font-display text-2xl font-bold text-text-primary tracking-tight mb-6"
+                >
+                  Artículos relacionados
+                </h2>
+                <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
+                  {relatedPosts.map((related) => (
+                    <Link
+                      key={related.slug}
+                      href={`/blog/${related.slug}`}
+                      className="group flex flex-col justify-between gap-3 p-5 rounded-xl bg-white/[0.02] border border-white/10 hover:border-accent/40 hover:bg-white/[0.04] transition-all"
+                    >
+                      <div className="flex flex-col gap-2">
+                        {related.tags[0] && (
+                          <span className="self-start text-[11px] font-mono font-medium text-accent bg-accent/[0.08] border border-accent/20 px-2 py-0.5 rounded">
+                            {related.tags[0]}
+                          </span>
+                        )}
+                        <h3 className="font-display text-base font-bold text-text-primary group-hover:text-accent transition-colors leading-snug line-clamp-3">
+                          {related.title}
+                        </h3>
+                        <p className="text-xs text-text-secondary leading-relaxed line-clamp-2">
+                          {related.description}
+                        </p>
+                      </div>
+                      <span className="inline-flex items-center gap-1.5 text-xs font-medium text-text-primary group-hover:text-accent transition-colors pt-1">
+                        <span>Leer artículo</span>
+                        <ArrowRight weight="bold" className="w-3.5 h-3.5 transition-transform group-hover:translate-x-0.5" />
+                      </span>
+                    </Link>
+                  ))}
+                </div>
+              </section>
+            )}
 
             <AuthorBio />
           </article>

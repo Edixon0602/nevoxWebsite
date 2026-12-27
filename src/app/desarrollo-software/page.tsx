@@ -1,4 +1,5 @@
 import { Metadata } from "next";
+import Link from "next/link";
 import { absoluteUrl } from "@/lib/site";
 import { Navbar } from "@/components/layout/Navbar";
 import { Footer } from "@/components/layout/Footer";
@@ -9,8 +10,8 @@ import { WHATSAPP_MESSAGES } from "@/lib/whatsapp";
 import { ArrowRight, Browsers, UsersThree, Database, PlugsConnected, WhatsappLogo } from "@phosphor-icons/react/dist/ssr";
 
 export const metadata: Metadata = {
-  title: "Desarrollo de Software a Medida en Venezuela | Nevox",
-  description: "Desarrollamos aplicaciones web, plataformas SaaS, portales de clientes B2B, sistemas internos e integraciones cloud con Next.js y TypeScript para empresas en Venezuela y LATAM.",
+  title: "Agencia de Desarrollo de Software a Medida en Venezuela | Nevox",
+  description: "Agencia de desarrollo de software a medida en Venezuela. Apps web Next.js, portales B2B y sistemas internos sin licencias por usuario. Cotiza por WhatsApp.",
   alternates: {
     canonical: '/desarrollo-software',
     languages: {
@@ -20,8 +21,8 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
-    title: "Desarrollo de Software a Medida en Venezuela | Nevox",
-    description: "Desarrollamos aplicaciones web, plataformas SaaS, portales de clientes B2B, sistemas internos e integraciones cloud con Next.js y TypeScript para empresas en Venezuela y LATAM.",
+    title: "Agencia de Desarrollo de Software a Medida en Venezuela | Nevox",
+    description: "Agencia de desarrollo de software a medida en Venezuela. Apps web Next.js, portales B2B y sistemas internos sin licencias por usuario. Cotiza por WhatsApp.",
     url: absoluteUrl('/desarrollo-software'),
     siteName: "Nevox",
     locale: "es_ES",
@@ -116,6 +117,195 @@ export default function DesarrolloSoftware() {
                 Conectamos tus sistemas propios con pasarelas de pago, CRMs, ERPs, WhatsApp Business API y servicios en la nube mediante endpoints seguros, webhooks y bases de datos PostgreSQL.
               </p>
             </Card>
+          </div>
+        </SectionWrapper>
+
+        {/* Sprint Methodology */}
+        <SectionWrapper size="default">
+          <div className="flex flex-col gap-4 mb-16">
+            <span className="text-xs font-semibold uppercase tracking-[0.2em] text-accent">
+              Proceso de ingeniería
+            </span>
+            <h2 className="font-display text-4xl md:text-5xl font-bold tracking-tight text-text-primary max-w-2xl">
+              Metodología de desarrollo por sprints
+            </h2>
+            <p className="text-text-secondary leading-relaxed max-w-2xl">
+              Trabajamos con ciclos cortos, código tipado y visibilidad total desde el primer día para evitar sorpresas de alcance o presupuesto.
+            </p>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-6 lg:gap-8">
+            <Card innerClassName="flex flex-col gap-4">
+              <span className="text-xs font-semibold uppercase tracking-widest text-accent">
+                Fase 01
+              </span>
+              <h3 className="font-display text-2xl font-bold text-text-primary">
+                Arquitectura &amp; Alcance
+              </h3>
+              <p className="text-text-secondary leading-relaxed">
+                Mapeamos reglas de negocio, roles de usuario, modelo de datos y flujos críticos. Cerramos un alcance claro con cronograma por hitos antes de escribir la primera línea de código.
+              </p>
+            </Card>
+
+            <Card innerClassName="flex flex-col gap-4">
+              <span className="text-xs font-semibold uppercase tracking-widest text-accent">
+                Fase 02
+              </span>
+              <h3 className="font-display text-2xl font-bold text-text-primary">
+                Entregas semanales en Next.js, TypeScript y PostgreSQL
+              </h3>
+              <p className="text-text-secondary leading-relaxed">
+                Construimos sobre un stack moderno y mantenible. Cada semana pruebas avances reales en un entorno de staging para validar la experiencia de uso y ajustar detalles a tiempo.
+              </p>
+            </Card>
+
+            <Card innerClassName="flex flex-col gap-4">
+              <span className="text-xs font-semibold uppercase tracking-widest text-accent">
+                Fase 03
+              </span>
+              <h3 className="font-display text-2xl font-bold text-text-primary">
+                Despliegue cloud y transferencia 100% del código
+              </h3>
+              <p className="text-text-secondary leading-relaxed">
+                Publicamos en infraestructura segura con backups automatizados, entregamos el repositorio completo bajo tu propiedad y capacitamos a tu equipo para operar sin ataduras.
+              </p>
+            </Card>
+          </div>
+        </SectionWrapper>
+
+        {/* FAQ */}
+        <SectionWrapper size="default" className="bg-surface/30">
+          <div className="flex flex-col gap-4 mb-16">
+            <span className="text-xs font-semibold uppercase tracking-[0.2em] text-accent">
+              Preguntas frecuentes
+            </span>
+            <h2 className="font-display text-4xl md:text-5xl font-bold tracking-tight text-text-primary max-w-2xl">
+              Respuestas claras antes de construir
+            </h2>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-6 lg:gap-8">
+            <Card innerClassName="flex flex-col gap-3">
+              <h3 className="font-display text-xl font-bold text-text-primary">
+                ¿El código fuente es 100% propiedad de nuestra empresa?
+              </h3>
+              <p className="text-text-secondary leading-relaxed">
+                Sí. Al finalizar el proyecto transferimos el repositorio Git completo, la base de datos y la documentación técnica. No cobramos licencias por usuario ni te atamos a un proveedor único.
+              </p>
+            </Card>
+
+            <Card innerClassName="flex flex-col gap-3">
+              <h3 className="font-display text-xl font-bold text-text-primary">
+                ¿Cuánto tiempo toma lanzar un MVP o sistema interno?
+              </h3>
+              <p className="text-text-secondary leading-relaxed">
+                Un portal B2B o sistema interno enfocado en resolver un proceso clave suele lanzarse en 4 a 6 semanas. Plataformas SaaS completas o ERPs multi-módulo toman entre 8 y 12 semanas por entregas incrementales.
+              </p>
+            </Card>
+
+            <Card innerClassName="flex flex-col gap-3">
+              <h3 className="font-display text-xl font-bold text-text-primary">
+                ¿Cuáles son los rangos de inversión en USD en Venezuela?
+              </h3>
+              <p className="text-text-secondary leading-relaxed">
+                Los sistemas internos y portales iniciales parten desde $2,000–$4,500 USD según complejidad e integraciones. Productos SaaS o arquitecturas empresariales a medida se cotizan por hitos tras definir el alcance técnico.
+              </p>
+            </Card>
+
+            <Card innerClassName="flex flex-col gap-3">
+              <h3 className="font-display text-xl font-bold text-text-primary">
+                ¿Cómo manejan el soporte y la escalabilidad futura?
+              </h3>
+              <p className="text-text-secondary leading-relaxed">
+                Incluimos garantía técnica post-lanzamiento y planes opcionales de evolución continua para sumar módulos, integraciones con bancos o pasarelas y nuevas capacidades conforme crece tu operación.
+              </p>
+            </Card>
+          </div>
+        </SectionWrapper>
+
+        {/* Related Guides */}
+        <SectionWrapper size="default">
+          <div className="flex flex-col gap-4 mb-12">
+            <span className="text-xs font-semibold uppercase tracking-[0.2em] text-accent">
+              Recursos de arquitectura y negocio
+            </span>
+            <h2 className="font-display text-3xl md:text-4xl font-bold tracking-tight text-text-primary max-w-2xl">
+              Guías relacionadas
+            </h2>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+            <Link href="/blog/cuanto-cuesta-desarrollar-software-a-medida-venezuela" className="group block">
+              <Card className="h-full transition-colors group-hover:border-accent/40" innerClassName="flex flex-col justify-between gap-4">
+                <div className="flex flex-col gap-2">
+                  <span className="text-xs font-semibold uppercase tracking-widest text-accent">Presupuesto</span>
+                  <h3 className="font-display text-xl font-bold text-text-primary group-hover:text-accent transition-colors">
+                    Cuánto cuesta desarrollar software a medida en Venezuela
+                  </h3>
+                  <p className="text-sm text-text-secondary leading-relaxed">
+                    Rangos reales en USD, qué variables suben o bajan el costo y cómo estructurar un MVP rentable.
+                  </p>
+                </div>
+                <span className="inline-flex items-center gap-2 text-sm font-semibold text-accent">
+                  <span>Leer guía</span>
+                  <ArrowRight weight="bold" className="w-4 h-4 transition-transform group-hover:translate-x-1" />
+                </span>
+              </Card>
+            </Link>
+
+            <Link href="/blog/software-a-medida-vs-saas-empresas-venezuela" className="group block">
+              <Card className="h-full transition-colors group-hover:border-accent/40" innerClassName="flex flex-col justify-between gap-4">
+                <div className="flex flex-col gap-2">
+                  <span className="text-xs font-semibold uppercase tracking-widest text-accent">Decisión</span>
+                  <h3 className="font-display text-xl font-bold text-text-primary group-hover:text-accent transition-colors">
+                    Software a medida vs. SaaS: qué conviene a tu empresa
+                  </h3>
+                  <p className="text-sm text-text-secondary leading-relaxed">
+                    Cuándo pagar licencias mensuales tiene sentido y cuándo construir tu propia plataforma ahorra dinero.
+                  </p>
+                </div>
+                <span className="inline-flex items-center gap-2 text-sm font-semibold text-accent">
+                  <span>Leer guía</span>
+                  <ArrowRight weight="bold" className="w-4 h-4 transition-transform group-hover:translate-x-1" />
+                </span>
+              </Card>
+            </Link>
+
+            <Link href="/blog/reemplazar-excel-por-sistema-web-empresas-venezuela" className="group block">
+              <Card className="h-full transition-colors group-hover:border-accent/40" innerClassName="flex flex-col justify-between gap-4">
+                <div className="flex flex-col gap-2">
+                  <span className="text-xs font-semibold uppercase tracking-widest text-accent">Operaciones</span>
+                  <h3 className="font-display text-xl font-bold text-text-primary group-hover:text-accent transition-colors">
+                    Cómo reemplazar Excel por un sistema web interno
+                  </h3>
+                  <p className="text-sm text-text-secondary leading-relaxed">
+                    Señales de que tus hojas de cálculo frenan tus ventas y cómo migrar sin perder datos históricos.
+                  </p>
+                </div>
+                <span className="inline-flex items-center gap-2 text-sm font-semibold text-accent">
+                  <span>Leer guía</span>
+                  <ArrowRight weight="bold" className="w-4 h-4 transition-transform group-hover:translate-x-1" />
+                </span>
+              </Card>
+            </Link>
+
+            <Link href="/blog/desarrollo-portal-de-clientes-b2b-venezuela" className="group block">
+              <Card className="h-full transition-colors group-hover:border-accent/40" innerClassName="flex flex-col justify-between gap-4">
+                <div className="flex flex-col gap-2">
+                  <span className="text-xs font-semibold uppercase tracking-widest text-accent">Portales B2B</span>
+                  <h3 className="font-display text-xl font-bold text-text-primary group-hover:text-accent transition-colors">
+                    Desarrollo de portales de clientes B2B para empresas
+                  </h3>
+                  <p className="text-sm text-text-secondary leading-relaxed">
+                    Cómo habilitar pedidos, facturación y seguimiento en línea 24/7 para tus clientes corporativos.
+                  </p>
+                </div>
+                <span className="inline-flex items-center gap-2 text-sm font-semibold text-accent">
+                  <span>Leer guía</span>
+                  <ArrowRight weight="bold" className="w-4 h-4 transition-transform group-hover:translate-x-1" />
+                </span>
+              </Card>
+            </Link>
           </div>
         </SectionWrapper>
 

@@ -1,6 +1,6 @@
 # Plan SEO/GEO — Bloque 2: Clúster Vertical de Software a Medida (Venezuela)
 
-> **Estado:** Pendiente de ejecución (publicar a ritmo natural de **2 artículos por semana** en las próximas 2 semanas para consolidar autoridad temática sin picos artificiales de URLs).
+> **Estado:** Semana 1 publicada el **2026-12-27** (artículos 1 y 2 + artículo adicional `paquetes-precios-marketing-digital-redes-sociales-venezuela` lanzado en paralelo por demanda de precios en GSC). Semana 2 pendiente de ejecución para mantener el ritmo natural de publicación.
 >
 > **Dominio canónico:** `https://nevox.pro` · **Conversión:** WhatsApp directo (`+58 422 099 0563`) · **Notificación post-deploy:** `npm run indexnow`
 
@@ -14,16 +14,18 @@ Capturar búsquedas **BOFU (Bottom-of-Funnel)** por industria y tecnología espe
 
 ## Los 4 Artículos Planificados (`src/content/blog/`)
 
-### Semana 1 (2 artículos)
+### Semana 1 (2 artículos — Publicados el 2026-12-27)
 
-#### 1. `software-inventario-pedidos-multimoneda-distribuidoras-venezuela.mdx`
+> **Nota de ejecución:** Junto con los 2 artículos de Semana 1, el **2026-12-27** también se lanzó `paquetes-precios-marketing-digital-redes-sociales-venezuela.mdx` para capturar demanda transaccional de precios detectada en Google Search Console.
+
+#### 1. `software-inventario-pedidos-multimoneda-distribuidoras-venezuela.mdx` *(Publicado 2026-12-27)*
 - **Keyword principal:** *software de inventario y pedidos multimoneda para distribuidoras en Venezuela*
 - **Long-tails secundarias:** *sistema de control de inventario Bs USD Venezuela*, *app de pedidos para vendedores en ruta Venezuela*, *ERP ligero para mayoristas Venezuela*
 - **Ángulo:** Dolor real de distribuidoras y mayoristas venezolanos (tasas BCV/paralelo, listas de precios multimoneda, pedidos tomados por WhatsApp que descuadran el inventario, vendedores en ruta sin visibilidad de stock).
 - **Tablas GFM:** Comparativa Excel vs. ERP genérico vs. sistema web a medida + rangos de inversión y tiempos de despliegue en USD.
 - **Enlaces internos:** `/desarrollo-software`, `/blog/reemplazar-excel-por-sistema-web-empresas-venezuela`, `/blog/cuanto-cuesta-desarrollar-software-a-medida-venezuela`, `/blog/desarrollo-portal-de-clientes-b2b-venezuela`.
 
-#### 2. `conectar-saint-profit-plus-odoo-whatsapp-api-venezuela.mdx`
+#### 2. `conectar-saint-profit-plus-odoo-whatsapp-api-venezuela.mdx` *(Publicado 2026-12-27)*
 - **Keyword principal:** *cómo conectar Saint Profit Plus u Odoo con WhatsApp vía API en Venezuela*
 - **Long-tails secundarias:** *integrar Saint Administrativo con WhatsApp*, *API para Profit Plus Venezuela*, *conectar ERP contable con tienda web y WhatsApp*
 - **Ángulo:** Cómo mantener el ERP fiscal/contable que ya usa la empresa (Saint, Profit Plus, Valery, Odoo) sin reemplazarlo, construyendo encima una capa moderna con APIs/webhooks + Next.js + WhatsApp Business API para consultar stock, precios y estados de pedido en tiempo real.

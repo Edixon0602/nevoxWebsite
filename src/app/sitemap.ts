@@ -2,7 +2,7 @@ import { MetadataRoute } from 'next';
 import { getBlogPosts } from '@/lib/blog';
 import { absoluteUrl } from '@/lib/site';
 
-const STATIC_LAST_MODIFIED = new Date('2026-12-09');
+const STATIC_LAST_MODIFIED = new Date('2026-12-27');
 const MARKETING_LAST_MODIFIED = new Date('2026-12-14');
 
 const BILINGUAL_PAIRS: Array<[esPath: string, enPath: string, lastModified?: Date]> = [
@@ -10,8 +10,6 @@ const BILINGUAL_PAIRS: Array<[esPath: string, enPath: string, lastModified?: Dat
   ['/desarrollo-software', '/en/desarrollo-software'],
   ['/automatizacion', '/en/automatizacion'],
   ['/marketing-digital', '/en/marketing-digital', MARKETING_LAST_MODIFIED],
-  ['/privacidad', '/en/privacidad'],
-  ['/terminos', '/en/terminos'],
 ];
 
 const MONOLINGUAL_ROUTES = ['/blog', '/blog/autor/edixon-serrano'];

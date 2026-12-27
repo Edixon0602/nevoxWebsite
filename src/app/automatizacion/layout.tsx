@@ -2,8 +2,8 @@ import { Metadata } from "next";
 import { absoluteUrl } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: "Automatización con IA en Venezuela — Chatbots & RPA | Nevox",
-  description: "Automatiza tu negocio con IA en Venezuela. Chatbots inteligentes, integración de CRMs y dashboards en tiempo real. Consulta sin costo.",
+  title: "Agencia de Automatización con IA y Agentes Inteligentes | Nevox",
+  description: "Agencia de automatización con IA en Venezuela y LATAM. Agentes WhatsApp, flujos n8n y RPA a medida para escalar tu operación. Cotiza directo por WhatsApp.",
   alternates: {
     canonical: '/automatizacion',
     languages: {
@@ -13,8 +13,8 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
-    title: "Automatización con IA en Venezuela — Chatbots & RPA | Nevox",
-    description: "Automatiza tu negocio con IA en Venezuela. Chatbots inteligentes, integración de CRMs y dashboards en tiempo real. Consulta sin costo.",
+    title: "Agencia de Automatización con IA y Agentes Inteligentes | Nevox",
+    description: "Agencia de automatización con IA en Venezuela y LATAM. Agentes WhatsApp, flujos n8n y RPA a medida para escalar tu operación. Cotiza directo por WhatsApp.",
     url: absoluteUrl('/automatizacion'),
     siteName: "Nevox",
     locale: "es_ES",

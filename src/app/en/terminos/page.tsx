@@ -6,6 +6,7 @@ import { Footer } from "@/components/layout/Footer";
 export const metadata: Metadata = {
   title: "Terms and Conditions | Nevox",
   description: "Terms and conditions governing the use of Nevox website and services.",
+  robots: { index: false, follow: true },
   alternates: {
     canonical: '/en/terminos',
     languages: {

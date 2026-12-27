@@ -6,6 +6,7 @@ import { absoluteUrl } from "@/lib/site";
 export const metadata: Metadata = {
   title: "Política de Privacidad | Nevox",
   description: "Política de privacidad y tratamiento de datos de Nevox.",
+  robots: { index: false, follow: true },
   alternates: {
     canonical: '/privacidad',
     languages: {
